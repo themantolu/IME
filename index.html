@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International Medical Professional Association</title>
+    <meta name="description"
+        content="Global Collaboration for Medical Professionals. Continuous training, network building, and sustainable healthcare.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img"
+                    onerror="this.style.display='none'">
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+
+                <!-- About dropdown -->
+                <div class="nav-dropdown">
+                    <a href="about.html">About <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About Us</a>
+                        <a href="leadership.html">Our Leadership</a>
+                        <a href="past-projects.html">Past Projects</a>
+                    </div>
+                </div>
+
+                <!-- Programs dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ai4african-health.html">AI4African Health Initiative</a>
+                        <a href="medical-training-excellence.html">Medical Training Excellence</a>
+                    </div>
+                </div>
+                <a href="partners.html">Partnerships</a>
+                <a href="#resources">Resources</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="btn btn-donate" style="color:#ffffff">Donate Now!
+                    <span class=" circle-icon"><i data-lucide="chevron-right"></i></span></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+            <a href="#home" class="active">Home</a>
+            <div class="mobile-nav-dropdown">
+                <a href="about.html">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="past-projects.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Past
+                        Projects</a>
+                </div>
+            </div>
+            <div class="mobile-nav-dropdown">
+                <a href="#programs">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                </div>
+            </div>
+            <a href="#partnerships">Partnerships</a>
+            <a href="#resources">Resources</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="btn btn-donate w-full">Donate Now! <span class="circle-icon"><i
+                        data-lucide="chevron-right"></i></span></a>
+        </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <section class="hero w-full">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="hero-content">
+                    <!-- Blue square decoration -->
+                    <div class="blue-square"></div>
+                    <h1>Global Collaboration</h1>
+                    <p>Connecting Healthcare experts across continents to strengthen healthcare capacity</p>
+                    <a href="#programs" class="btn btn-yellow mt-4">Our Programs <span class="circle-icon-blue"><i
+                                data-lucide="chevron-right"></i></span></a>
+                </div>
+                <div class="hero-image" style="background-image: url('image/Home/header slide 1.jpg');"></div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="hero-content">
+                    <div class="blue-square"></div>
+                    <h1>Empowerment through Health</h1>
+                    <p>Dedicated to enhancing healthcare access and delivery across Africa, the U.S and undeserved
+                        communities globally</p>
+                    <a href="#about" class="btn btn-yellow mt-4">Our Mission <span class="circle-icon-blue"><i
+                                data-lucide="chevron-right"></i></span></a>
+                </div>
+                <div class="hero-image" style="background-image: url('image/Home/Empowerment through Health.jpg');">
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="hero-content">
+                    <div class="blue-square"></div>
+                    <h1>AI4africa Initiative</h1>
+                    <p>Transforming African Healthcare through Artificial Intelligence</p>
+                    <a href="#programs" class="btn btn-yellow mt-4">Explore Solutions <span class="circle-icon-blue"><i
+                                data-lucide="chevron-right"></i></span></a>
+                </div>
+                <div class="hero-image" style="background-image: url('image/Home/AI4africa Initiative.jpg');"></div>
+            </div>
+        </div>
+        <!-- Slider Controls -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section id="about" class="who-we-are w-full" style="background-image: url('image/Home/welcome section.jpg');">
+        <div class="gradient-overlay"></div>
+        <div class="container relative-z">
+            <div class="welcome-text-wrapper">
+                <span class="welcome-badge">Welcome to IME</span>
+                <h2>Empowerment<br>through Healthcare</h2>
+                <p>We are a nonprofit organization committed to mobilizing resources and executing programs that advance
+                    healthcare access across Africa, the U.S. and underserved communities globally.</p>
+                <a href="about.html" class="btn btn-yellow w-max">Learn More <span class="circle-icon-blue"><i
+                            data-lucide="chevron-right"></i></span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <div class="stat-number-wrapper"><span class="count-up" data-target="85">0</span>+</div>
+                <p>Years Combined<br>Experience</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number-wrapper"><span class="count-up" data-target="12">0</span>+</div>
+                <p>African Nations<br>Served</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number-wrapper"><span class="count-up" data-target="1997" data-speed="fast">0</span>
+                </div>
+                <p>The Year<br>Founded</p>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number-wrapper">AI</div>
+                <p>Healthcare<br>Innovation</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision container">
+        <div class="mv-card">
+            <div class="mv-header">
+                <div class="icon-box icon-yellow"><i data-lucide="target"></i></div>
+                <h3>Our Mission</h3>
+            </div>
+            <p style="margin-bottom: 20px;">IME's mission is to bring together healthcare professionals,
+                policymakers, educators, entrepreneurs,
+                industry leaders, and ICT experts from Africa, the U.S., and the African Diaspora to design and
+                implement innovative and effective programs to enhance and extend healthcare delivery in Africa and
+                underserved communities in the U.S.</p>
+
+            <p> Public, private and academic partnerships are a vital mechanism for African countries to address
+                their multifaceted healthcare challenges successfully.</p>
+        </div>
+        <div class="mv-card">
+            <div class="mv-header">
+                <div class="icon-box icon-cyan"><i data-lucide="globe"></i></div>
+                <h3>Our Vision</h3>
+            </div>
+            <p style="margin-bottom: 20px;">The convergence of medical and information technology, the evolution of
+                international policies, and
+                changes in the public/private funding environment represent historic opportunities.</p>
+            <p>IME is open to assisting and working with African governments in developing their capacity to
+                achieve decent and adequate healthcare services, particularly in underserved communities.</p>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs-section bg-light">
+        <div class="container">
+            <div class="section-header center"
+                style="display: flex; flex-direction: column; align-items: center; margin-bottom: 4rem;">
+                <span class="welcome-badge">What we do</span>
+                <h2 style="color: var(--primary-navy); margin-bottom: 0.75rem;">Our Programs</h2>
+                <p style="color: var(--text-main); font-size: 1rem; ">Building a healthier future for all through
+                    comprehensive healthcare initiatives</p>
+            </div>
+            <div class="programs-grid">
+                <!-- Program 1 -->
+                <a href="medical-training-excellence.html" class="program-card">
+                    <div class="img-wrapper"><img src="image/Home/medical training.jpg" alt="Medical Training"></div>
+                    <div class="card-body">
+                        <h4>Medical Training</h4>
+                        <p>We provide education and hands-on training programs for healthcare professionals in
+                            underserved areas, focusing on capacity building and knowledge transfer.</p>
+                        <div class="circle-btn"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <!-- Program 2 -->
+                <a href="medical-training-excellence.html" class="program-card">
+                    <div class="img-wrapper"><img src="image/Home/global outreach.jpg" alt="Global Outreach"></div>
+                    <div class="card-body">
+                        <h4>Global Outreach</h4>
+                        <p>Our initiatives focus on delivering essential medical support to enhance public health
+                            outcomes across African nations and underserved U.S. communities.</p>
+                        <div class="circle-btn"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <!-- Program 3 -->
+                <a href="#programs" class="program-card">
+                    <div class="img-wrapper"><img src="image/Home/Collaborative Research.jpg"
+                            alt="Collaborative Research"></div>
+                    <div class="card-body">
+                        <h4>Collaborative Research</h4>
+                        <p>We foster partnerships to conduct research that addresses global health challenges, with a
+                            focus on AI-powered solutions and innovative healthcare delivery.</p>
+                        <div class="circle-btn"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values & Tabs -->
+    <section class="initiatives-section"
+        style="background-color: var(--primary-cyan); background-image: url('image/Home/AI4African Health Initiative section.jpg'); background-size: 100% ; background-repeat: no-repeat; background-position: top center;">
+        <div class="container">
+            <div class="section-header" style="text-align: left; margin-bottom: 3rem;">
+                <h2 style="color: white; font-size: 2.25rem; margin-bottom: 0.5rem; font-weight: 700;">AI4African Health
+                    Initiative</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1rem; margin: 0;">Transforming African Healthcare
+                    Through Artificial Intelligence</p>
+            </div>
+
+            <div class="initiatives-top-cards">
+                <div class="init-card"
+                    style="display: flex; flex-direction: column; gap: 1.5rem; padding: 2.5rem; border: none; border-radius: 1rem; background-color: white; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div
+                            style="width: 4rem; height: 4rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; background-color: #fef3c7; color: var(--primary-yellow); flex-shrink: 0;">
+                            <i data-lucide="award" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h4 style="font-size: 1.5rem; font-weight: 700; color: var(--primary-navy); margin: 0;">Our
+                            Vision</h4>
+                    </div>
+                    <p style="color: var(--text-main); font-size: 16px; line-height: 1.7; margin: 0;">To harness the
+                        power of AI to address Africa's most pressing health challenges while ensuring technological
+                        solutions are culturally relevant, linguistically appropriate, and ethically developed with
+                        African ownership and leadership.</p>
+                </div>
+
+                <div class="init-card"
+                    style="display: flex; flex-direction: column; gap: 1.5rem; padding: 2.5rem; border: none; border-radius: 1rem; background-color: white; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);">
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div
+                            style="width: 4rem; height: 4rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; background-color: #cffafe; color: var(--primary-cyan); flex-shrink: 0;">
+                            <i data-lucide="globe" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <h4 style="font-size: 1.5rem; font-weight: 700; color: var(--primary-navy); margin: 0;">Expected
+                            Impact</h4>
+                    </div>
+                    <p style="color: var(--text-main); font-size: 16px; line-height: 1.7; margin: 0;">By 2027, we
+                        project enhanced health outcomes for 10 million Africans through AI-enhanced disease
+                        surveillance, optimized resource allocation, and strengthened health worker capacity.</p>
+                </div>
+            </div>
+
+            <!-- Tabs Component -->
+            <div class="tabs-container">
+                <div class="tabs-sidebar">
+                    <h3>Initiative Components</h3>
+                    <button class="tab-btn active" data-tab="tab1"
+                        style="font-size: 16px; font-family: 'Montserrat', sans-serif;">Stakeholder Conference<i
+                            data-lucide="chevron-right"></i></button>
+                    <button class="tab-btn" data-tab="tab2"
+                        style="font-size: 16px; font-family: 'Montserrat', sans-serif;">5-Country
+                        Implementation<i data-lucide="chevron-right"></i></button>
+                    <button class="tab-btn" data-tab="tab3"
+                        style="font-size: 16px; font-family: 'Montserrat', sans-serif;">AI Pilot
+                        Program<i data-lucide="chevron-right"></i></button>
+                </div>
+                <div class="tabs-content">
+                    <!-- Tab 1 -->
+                    <div class="tab-pane active" id="tab1">
+                        <div class="tab-text">
+                            <h3 style="font-size: 20px; font-weight: 700;">Stakeholder Conference</h3>
+                            <p>Landmark conference in Johannesburg, South Africa (Spring 2026) bringing together African
+                                leaders, healthcare professionals, and AI experts.</p>
+
+                        </div>
+                        <div class="tab-img"><img src="image/Home/stakeholder.jpg" alt="Innovative Approach">
+                        </div>
+                    </div>
+                    <!-- Tab 2 -->
+                    <div class="tab-pane" id="tab2">
+                        <div class="tab-text">
+                            <h3 style="font-size: 20px; font-weight: 700;">5-Country Implementation</h3>
+                            <p>Initial rollout across 5 African countries, creating a foundation for continent-wide
+                                expansion and impact.</p>
+
+                        </div>
+                        <div class="tab-img"><img src="image/Home/africa.jpg" alt="Global Reach"></div>
+                    </div>
+                    <!-- Tab 3 -->
+                    <div class="tab-pane" id="tab3">
+                        <div class="tab-text">
+                            <h3 style="font-size: 20px; font-weight: 700;">AI Pilot Program</h3>
+                            <p>Innovative Proof of Concept integrating Large Language Models (LLMs) with Small African
+                                Language Models (SLAMs) for health applications.</p>
+
+                        </div>
+                        <div class="tab-img"><img src="image/Home/AI.jpg" alt="Quality Support"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Alignment Banner -->
+    <section class="strategic-alignment bg-cyan">
+        <div class="container">
+            <h2 style="color: white; font-size:24px; font-weight: 700; margin-bottom: 0.5rem;">Strategic Alignment
+            </h2>
+            <div class="alignment-grid">
+                <div class="align-item">
+                    <i data-lucide="check-circle-2" class="text-white"></i>
+                    <p class="text-white">UN Sustainable Development Goals (SDGs 3, 9, 10, 17)</p>
+                </div>
+                <div class="align-item">
+                    <i data-lucide="check-circle-2" class="text-white"></i>
+                    <p class="text-white">South Africa's G20 presidency priorities</p>
+                </div>
+                <div class="align-item">
+                    <i data-lucide="check-circle-2" class="text-white"></i>
+                    <p class="text-white">African Union's AI Position Paper</p>
+                </div>
+                <div class="align-item">
+                    <i data-lucide="check-circle-2" class="text-white"></i>
+                    <p class="text-white">Africa Declaration on Artificial Intelligence (April 2025)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-section bg-cyan">
+        <div class="container">
+            <div class="cta-box bg-navy">
+                <h2 style="font-weight: 700; font-size: 36px;">Join the AI4African Health Revolution</h2>
+                <p>Partner with us to transform healthcare delivery across Africa through innovative AI solutions that
+                    respect African cultures, languages, and leadership.</p>
+                <a href="contact.html" class="btna btna-yellow"
+                    style="display: inline-flex; align-items: center; gap: 0.75rem; border-radius: 999px; font-weight: 600; padding: 0.8rem 1.75rem; color: var(--primary-navy);">
+                    Partner with Us
+                    <span
+                        style="background-color: var(--primary-navy); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i data-lucide="chevron-right"
+                            style="width: 18px; height: 18px; color: var(--primary-yellow);"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board of Directors -->
+    <section class="directors-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="welcome-badge">Leadership</span>
+                <h2 style="margin-bottom: 0.75rem;">Board of Directors</h2>
+                <p style="font-size: 0.95rem; max-width: 620px; margin: 0 auto 2.5rem; margin-bottom: 4rem">Dedicated
+                    individuals committed
+                    to addressing escalating health challenges facing African populations</p>
+            </div>
+            <div class="directors-grid" style="margin-bottom: 3rem">
+                <a href="leadership.html#board-of-directors" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. Doris Browne.jpg" alt="Dr. Doris Browne">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. Doris Browne</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="leadership.html#board-of-directors" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. Henry M. Musenge.jpg" alt="Dr. Henry M. Musenge">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. Henry M. Musenge</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="leadership.html#board-of-directors" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. L. Moretlo Molefi.jpg" alt="Dr. L. Moretlo Molefi">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. L. Moretlo Molefi</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="leadership.html#board-of-directors" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. Sylvanus A. Ayeni.jpg" alt="Dr. Sylvanus A. Ayeni">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. Sylvanus A. Ayeni</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="leadership.html#board-of-directors" class="director-card">
+                    <img src="image/Home/Board of Directors/Mr. Basil F. Olisa.jpg" alt="Mr. Basil F. Olisa">
+                    <div class="director-info">
+                        <div>
+                            <h5>Mr. Basil F. Olisa</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="leadership.html#board-of-directors" class="director-card">
+                    <img src="image/Home/Board of Directors/Prof. Sababu K. Shabaka.jpg" alt="Prof. Sababu K. Shabaka">
+                    <div class="director-info">
+                        <div>
+                            <h5>Prof. Sababu K. Shabaka</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+            </div>
+            <div class="center mt-4">
+                <a href="leadership.html" class="btn btn-yellow"
+                    style="display: inline-flex; align-items: center; gap: 0.75rem; border-radius: 999px; font-weight: 600; padding: 0.8rem 1.75rem; ">
+                    View All Board Members
+                    <span
+                        style="background-color: var(--primary-navy); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <i data-lucide="chevron-right"
+                            style="width: 18px; height: 18px; color: var(--primary-yellow);"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section bg-light">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <div class="section-header">
+                    <span class="welcome-badge">Contact Us</span>
+                    <h2>Get in touch</h2>
+                </div>
+                <p class="mt-minus">Join us in our mission to enhance healthcare access and delivery across Africa and
+                    underserved communities in the U.S.</p>
+                <div class="contact-methods">
+                    <div class="method-item">
+                        <div class="icon-box-sm bg-navy-light text-navy"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h5>Our Headquarters</h5>
+                            <p>International Medical Exchange, Inc. <br>P.O. Box 4234 <br>Silver Spring, MD 20914
+                                <br>USA
+                            </p>
+                        </div>
+                    </div>
+                    <div class="method-item">
+                        <div class="icon-box-sm bg-navy-light text-navy"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h5>Call Us</h5>
+                            <p>+1 (301) 608-2224</p>
+                        </div>
+                    </div>
+                    <div class="method-item">
+                        <div class="icon-box-sm bg-navy-light text-navy"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h5>Email</h5>
+                            <p>info@ime-inc.org</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <form action="contact.php" method="POST" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" name="fname" placeholder="John" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" name="lname" placeholder="Doe" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="How can we help you?"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-yellow w-full">Send Message</button>
+                    <div id="formResponse" class="form-response"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Mission Split -->
+    <section class="about-support-split">
+        <div class="about-support-img"></div>
+        <div class="about-support-content">
+            <h2>Support Our Mission</h2>
+            <p>Your donation helps us expand healthcare access and enhance medical training across underserved
+                communities.</p>
+            <a href="#donate" class="btn btn-yellow">
+                Donate Now!
+                <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">
+                    <img src="image/Home/footer logo.png" alt="IME Logo">
+                </a>
+
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="ai4african-health.html">Programs</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy & Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                    International Medical Exchange, Inc.<br>
+                    P.O. Box 4234<br>
+                    Silver Spring, MD 20914<br>
+                    USA
+                </p>
+                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="tel:+13016082224">+1 (301) 608-2224</a>
+                </p>
+                <p style="font-size: 0.9rem;"><a href="mailto:info@ime-inc.org">info@ime-inc.org</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Our Programs</h4>
+                <ul>
+                    <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
+                    <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
+                    <li><a href="#programs">Global Outreach</a></li>
+                    <li><a href="#programs">Research Initiatives</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Subscribe</h4>
+                <p>Subscribe to our Newsletter</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 International Medical Exchange, Inc. All rights reserved. | Nonprofit Organization
+                Est. 1997</p>
+            <p style="font-size: 0.7rem; color: rgba(255, 255, 255, 0.4); max-width: 800px;">This website uses cookies
+                to enhance your browsing experience and analyze website traffic. We use essential cookies for site
+                functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
+                preferences. You can manage cookie settings through your browser. For more information, see our <a
+                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
