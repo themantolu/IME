@@ -41,8 +41,13 @@
                     <a href="about.html" class="active">About <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
                         <a href="about.html" class="active">About Us</a>
+                        <a href="about.html#mission-vision">Mission & Vision</a>
+                        <a href="about.html#history">The History of IME</a>
                         <a href="leadership.html">Our Leadership</a>
-                        <a href="past-projects.html">Past Projects</a>
+                        <a href="leadership.html#board-of-directors"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
+                        <a href="leadership.html#advisory-council"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
                     </div>
                 </div>
 
@@ -52,13 +57,16 @@
                     <div class="dropdown-menu">
                         <a href="ai4african-health.html">AI4African Health Initiative</a>
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
-                        <a href="index.html#programs">Other Programs</a>
+                        <a href="global-health-outreach.html">Global Health Outreach</a>
+                        <a href="collaborative-research.html">Collaborative Research</a>
+
                     </div>
                 </div>
+                <a href="past-projects.html">Projects</a>
                 <a href="partners.html">Partnerships</a>
                 <a href="index.html#resources">Resources</a>
                 <a href="contact.html">Contact</a>
-                <a href="contact.html" class="btn btn-donate" style="color:#ffffff">
+                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">
                     Donate Now!
                     <span class="circle-icon"><i data-lucide="chevron-right"></i></span>
                 </a>
@@ -70,11 +78,21 @@
         <div class="mobile-nav">
             <a href="index.html">Home</a>
             <div class="mobile-nav-dropdown">
-                <a href="about.html" class="active">About <i data-lucide="chevron-down" style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <a href="about.html" class="active">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
-                    <a href="about.html" class="active" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
-                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our Leadership</a>
-                    <a href="past-projects.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Past Projects</a>
+                    <a href="about.html" class="active"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html#mission-vision"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
+                    <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
+                        of IME</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="leadership.html#board-of-directors"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
+                    <a href="leadership.html#advisory-council"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
                 </div>
             </div>
             <a href="index.html#programs">Programs</a>
@@ -82,10 +100,15 @@
                 Health Initiative</a>
             <a href="medical-training-excellence.html"
                 style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+            <a href="global-health-outreach.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global
+                Health Outreach</a>
+            <a href="collaborative-research.html"
+                style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+            <a href="past-projects.html">Projects</a>
             <a href="partners.html">Partnerships</a>
             <a href="index.html#resources">Resources</a>
             <a href="index.html#contact">Contact</a>
-            <a href="index.html#contact" class="btn btn-donate w-full">
+            <a href="donate.html" class="btn btn-donate w-full">
                 Donate Now!
                 <span class="circle-icon"><i data-lucide="chevron-right"></i></span>
             </a>
@@ -114,9 +137,12 @@
         <div class="container relative-z">
             <div class="empowerment-text">
                 <span class="empowerment-badge">Welcome to IME</span>
-                <h2 class="empowerment-title">Empowerment<br>through Healthcare</h2>
-                <p>We are a nonprofit organization committed to mobilizing resources and executing programs that
-                    advance healthcare access across Africa, the U.S. and underserved communities globally.</p>
+                <h2 class="empowerment-title">Who we are</h2>
+                <p>IME is a 501(c)(3) nonprofit organization dedicated to mobilizing resources and implementing
+                    strategic programs that uplift underserved communities across the United States and African nations.
+                    Our mission centers on advancing equitable healthcare by enhancing the quality of medical services,
+                    expanding access to care, and reducing the financial barriers that prevent individuals from
+                    receiving the treatment they need.</p>
             </div>
         </div>
     </section>
@@ -150,7 +176,7 @@
     <!-- ═══════════════════════════════════════
      MISSION & VISION
 ════════════════════════════════════════ -->
-    <section class="about-mv-section">
+    <section id="mission-vision" class="about-mv-section">
         <div class="container">
             <div class="about-mv-grid">
 
@@ -178,11 +204,13 @@
                         </div>
                         <h3>Our Vision</h3>
                     </div>
-                    <p>The convergence of medical and information technology, the evolution of international policies,
-                        and changes in the public/private funding environment represent historic opportunities.</p>
-                    <p style="margin-top: 1rem;">IME is open to assisting and working with African governments in
-                        developing their capacity to achieve decent and adequate healthcare services, particularly in
-                        underserved communities.</p>
+                    <p>The convergence of medical and information technology, the evolution of international policy
+                        frameworks, and the shifting landscape of public and private funding present unprecedented
+                        opportunities to transform healthcare delivery on a global scale.
+                    </p>
+                    <p style="margin-top: 1rem;">IME welcomes collaboration with African governments to strengthen
+                        institutional capacity and advance the delivery of quality, equitable healthcare services with a
+                        particular focus on reaching the most underserved communities.</p>
                 </div>
 
             </div>
@@ -192,20 +220,26 @@
     <!-- ═══════════════════════════════════════
      HISTORY OF IME
 ════════════════════════════════════════ -->
-    <section class="history-section">
+    <section id="history" class="history-section">
         <div class="container">
             <div class="history-grid">
                 <!-- Left: Text content -->
                 <div class="history-text">
                     <h2 class="history-title">The History of IME</h2>
-                    <p>IME originated from a series of medical missions to Africa organized by Basil Medical Corporation
-                        (BMC), a U.S.-based company founded in 1991. Our focus was on procuring and supplying medical
-                        equipment and technology products.</p>
-                    <p>In response to requests from host governments, African-American physicians were recruited by BMC
-                        to travel to various African nations, sharing their expertise with local healthcare
-                        professionals and contributing to regional capacity-building efforts.</p>
-                    <p>International Medical Exchange, Inc. was officially incorporated as a nonprofit organization on
-                        January 16, 1997.</p>
+                    <p>IME traces its origins to a series of medical missions to Africa organized by Basil Medical
+                        Corporation (BMC), a U.S.-based company established in 1991 focused on procuring and supplying
+                        medical equipment and technology. In response to requests from host governments, BMC recruited
+                        African American physicians to travel to various African nations, where they shared their
+                        clinical expertise with local healthcare professionals, provided medical treatment, and
+                        contributed meaningfully to regional capacity-building initiatives.</p>
+
+                    <p>The missions yielded significant results, demonstrating the transformative outcomes that can be
+                        achieved when African and African American communities unite to confront shared healthcare
+                        challenges, advancing the health and well-being of Africans both on the continent and throughout
+                        the Diaspora. Building on this success, the governments of participating African nations sought
+                        BMC's support in convening conferences to establish frameworks for regional collaboration and
+                        develop coordinated strategies to address persistent health challenges.
+                    </p>
                 </div>
 
                 <!-- Right: Historical Image & Caption -->
@@ -233,47 +267,7 @@
                     to addressing escalating health challenges facing African populations</p>
             </div>
             <div class="directors-grid" style="margin-bottom: 3rem">
-                <a href="leadership.html#board-of-directors" class="director-card">
-                    <img src="image/Home/Board of Directors/Dr. Doris Browne.jpg" alt="Dr. Doris Browne">
-                    <div class="director-info">
-                        <div>
-                            <h5>Dr. Doris Browne</h5>
-                            <p>Director</p>
-                        </div>
-                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
-                    </div>
-                </a>
-                <a href="leadership.html#board-of-directors" class="director-card">
-                    <img src="image/Home/Board of Directors/Dr. Henry M. Musenge.jpg" alt="Dr. Henry M. Musenge">
-                    <div class="director-info">
-                        <div>
-                            <h5>Dr. Henry M. Musenge</h5>
-                            <p>Director</p>
-                        </div>
-                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
-                    </div>
-                </a>
-                <a href="leadership.html#board-of-directors" class="director-card">
-                    <img src="image/Home/Board of Directors/Dr. L. Moretlo Molefi.jpg" alt="Dr. L. Moretlo Molefi">
-                    <div class="director-info">
-                        <div>
-                            <h5>Dr. L. Moretlo Molefi</h5>
-                            <p>Director</p>
-                        </div>
-                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
-                    </div>
-                </a>
-                <a href="leadership.html#board-of-directors" class="director-card">
-                    <img src="image/Home/Board of Directors/Dr. Sylvanus A. Ayeni.jpg" alt="Dr. Sylvanus A. Ayeni">
-                    <div class="director-info">
-                        <div>
-                            <h5>Dr. Sylvanus A. Ayeni</h5>
-                            <p>Director</p>
-                        </div>
-                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
-                    </div>
-                </a>
-                <a href="leadership.html#board-of-directors" class="director-card">
+                <a href="mr-basil-f-olisa.html" class="director-card">
                     <img src="image/Home/Board of Directors/Mr. Basil F. Olisa.jpg" alt="Mr. Basil F. Olisa">
                     <div class="director-info">
                         <div>
@@ -283,7 +277,49 @@
                         <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="leadership.html#board-of-directors" class="director-card">
+                <a href="dr-doris-browne.html" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. Doris Browne.jpg" alt="Dr. Doris Browne">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. Doris Browne</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="dr-henry-m-musenge.html" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. Henry M. Musenge.jpg" alt="Dr. Henry M. Musenge">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. Henry M. Musenge</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="dr-sylvanus-a-ayeni.html" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. Sylvanus A. Ayeni.jpg" alt="Dr. Sylvanus A. Ayeni">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. Sylvanus A. Ayeni</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="dr-l-moretlo-molefi.html" class="director-card">
+                    <img src="image/Home/Board of Directors/Dr. L. Moretlo Molefi.jpg" alt="Dr. L. Moretlo Molefi">
+                    <div class="director-info">
+                        <div>
+                            <h5>Dr. L. Moretlo Molefi</h5>
+                            <p>Director</p>
+                        </div>
+                        <div class="circle-btn-sm"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+
+
+                <a href="prof-sababu-k-shabaka.html" class="director-card">
                     <img src="image/Home/Board of Directors/Prof. Sababu K. Shabaka.jpg" alt="Prof. Sababu K. Shabaka">
                     <div class="director-info">
                         <div>
@@ -318,7 +354,7 @@
             <h2>Support Our Mission</h2>
             <p>Your donation helps us expand healthcare access and enhance medical training across underserved
                 communities.</p>
-            <a href="#donate" class="btn btn-yellow">
+            <a href="donate.html" class="btn btn-yellow">
                 Donate Now!
                 <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
             </a>
@@ -347,7 +383,7 @@
                 <h4>Quick Links</h4>
                 <ul>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="index.html#programs">Programs</a></li>
+                    <li><a href="past-projects.html">Projects</a></li>
                     <li><a href="index.html#resources">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="#">Privacy & Policy</a></li>
@@ -370,8 +406,8 @@
                 <ul>
                     <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
                     <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
-                    <li><a href="index.html#programs">Global Outreach</a></li>
-                    <li><a href="index.html#programs">Research Initiatives</a></li>
+                    <li><a href="global-health-outreach.html">Global Health Outreach</a></li>
+                    <li><a href="collaborative-research.html">Collaborative Research</a></li>
                 </ul>
             </div>
             <div class="footera-col newsletter-col">

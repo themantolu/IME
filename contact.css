@@ -144,9 +144,9 @@
 }
 
 .form-group label {
-    font-weight: 600;
+    font-weight: 500;
     color: var(--text-dark);
-    font-size: 0.95rem;
+    font-size: 14px;
 }
 
 .form-group input,
@@ -156,7 +156,7 @@
     border: 1px solid #e2e8f0;
     border-radius: 0.75rem;
     font-family: inherit;
-    font-size: 1rem;
+    font-size: 13px;
     color: var(--text-dark);
     transition: border-color 0.3s, box-shadow 0.3s;
 }

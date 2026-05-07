@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Health Outreach - International Medical Exchange</title>
+    <meta name="description"
+        content="Bridging healthcare gaps across continents through sustainable delivery systems and culturally competent AI-enhanced services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Global styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Page specific styles -->
+    <link rel="stylesheet" href="global-health-outreach.css">
+    <link rel="stylesheet" href="contact.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+
+                <!-- About dropdown -->
+                <div class="nav-dropdown">
+                    <a href="about.html">About <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About Us</a>
+                        <a href="about.html#mission-vision">Mission & Vision</a>
+                        <a href="about.html#history">The History of IME</a>
+                        <a href="leadership.html">Our Leadership</a>
+                        <a href="leadership.html#board-of-directors"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
+                        <a href="leadership.html#advisory-council"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
+                    </div>
+                </div>
+
+                <!-- Programs dropdown -->
+                <div class="nav-dropdown">
+                    <a href="index.html#programs" class="active">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ai4african-health.html">AI4African Health Initiative</a>
+                        <a href="medical-training-excellence.html">Medical Training Excellence</a>
+                        <a href="global-health-outreach.html" class="active">Global Health Outreach</a>
+                        <a href="collaborative-research.html">Collaborative Research</a>
+                    </div>
+                </div>
+
+                <a href="past-projects.html">Projects</a>
+                <a href="partners.html">Partnerships</a>
+                <a href="index.html#resources">Resources</a>
+                <a href="contact.html">Contact</a>
+                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">Donate Now!
+                    <span class="circle-icon"><i data-lucide="chevron-right"></i></span></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+            <a href="index.html">Home</a>
+            <div class="mobile-nav-dropdown">
+                <a href="about.html">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html#mission-vision"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
+                    <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
+                        of IME</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="leadership.html#board-of-directors"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
+                    <a href="leadership.html#advisory-council"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
+                </div>
+            </div>
+            <div class="mobile-nav-dropdown">
+                <a href="index.html#programs" class="active">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                    <a href="global-health-outreach.html" class="active"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global Health Outreach</a>
+                    <a href="collaborative-research.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+                </div>
+            </div>
+            <a href="past-projects.html">Projects</a>
+            <a href="partners.html">Partnerships</a>
+            <a href="index.html#resources">Resources</a>
+            <a href="contact.html">Contact</a>
+            <a href="donate.html" class="btn btn-donate w-full">Donate Now! <span class="circle-icon"><i
+                        data-lucide="chevron-right"></i></span></a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="outreach-hero">
+        <div class="container">
+            <h1>Global Health Outreach</h1>
+            <nav class="ldr-breadcrumb" aria-label="Breadcrumb" style="justify-content: center;">
+                <a href="index.html">Home</a>
+                <span><i data-lucide="chevron-right"></i></span>
+                <span style="color:#fff;">Global Health Outreach</span>
+            </nav>
+
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="outreach-intro">
+        <div class="container">
+            <div class="outreach-grid">
+                <div class="outreach-content">
+                    <h2>Global Health Outreach</h2>
+                    <h3>Bridging Healthcare Gaps Across Continents</h3>
+                    <p> Picture comprehensive healthcare delivery systems that leverage our 27 years of cross-cultural
+                        medical exchange experience to create sustainable solutions. We envision networks of care that
+                        respect local contexts while introducing evidence-based innovations that transform communities.
+                    </p>
+                </div>
+                <div class="outreach-image">
+                    <img src="image/Global Health Outreach/global health.jpg" alt="Global Health Specialist">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="outreach-features">
+        <div class="container">
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="map"></i></div>
+                    <h4>African Community Health Networks</h4>
+                    <p>Establishing sustainable healthcare delivery systems that combine mobile health clinics, maternal
+                        care centers, and AI-powered diagnostic support across underserved regions.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon"><i data-lucide="users"></i></div>
+                    <h4>U.S. Underserved Communities</h4>
+                    <p>Addressing healthcare disparities through culturally competent AI-enhanced services, telemedicine
+                        integration, and community health partnerships.</p>
+                </div>
+                <!-- Card 3: Transformational Potential -->
+                <div class="feature-card dark">
+                    <h4>Transformational Potential</h4>
+                    <div class="stats-list">
+                        <div class="stat-row">
+                            <span class="stat-val">23</span>
+                            <span class="stat-label">Countries with Expansion Potential</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-val">500K+</span>
+                            <span class="stat-label">Lives We Could Impact Together</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-val">∞</span>
+                            <span class="stat-label">Possibilities with Your Partnership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA & Form Section -->
+    <section class="outreach-cta-form">
+        <div class="container">
+            <div class="cta-form-grid">
+                <div class="cta-info">
+                    <h2>Ready to Transform Healthcare Together?</h2>
+                    <p>These programs represent our vision for equitable, culturally-sensitive healthcare advancement.
+                        Your partnership, expertise, or support could be the catalyst that turns these concepts into
+                        life-changing realities. Whether you're interested in donating, partnering, volunteering, or
+                        collaborating, we want to hear from you.</p>
+
+                    <div class="cta-btns">
+                        <a href="#" class="cta-btn">
+                            <div class="cta-btn-icon"><i data-lucide="heart"></i></div>
+                            Become a Donor
+                        </a>
+                        <a href="#" class="cta-btn">
+                            <div class="cta-btn-icon"><i data-lucide="lightbulb"></i></div>
+                            Share Ideas
+                        </a>
+                        <a href="#" class="cta-btn">
+                            <div class="cta-btn-icon"><i data-lucide="user-plus"></i></div>
+                            Join Our Team
+                        </a>
+                        <a href="#" class="cta-btn">
+                            <div class="cta-btn-icon"><i data-lucide="handshake"></i></div>
+                            Partner with Us
+                        </a>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <h3>Let's Start the Conversation</h3>
+                    <p>Fill out this form to begin exploring how we can work together to advance equitable healthcare
+                        solutions.</p>
+
+                    <form id="outreachForm" onsubmit="event.preventDefault(); alert('Message sent!');">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name*</label>
+                                <input type="text" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address*</label>
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Organization/Institution</label>
+                                <input type="text" placeholder="Your name">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="Email">
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label>I'm Interested in</label>
+                            <select>
+                                <option>Select an option</option>
+                                <option>Partnership</option>
+                                <option>Donation</option>
+                                <option>Volunteering</option>
+                            </select>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <p>Programs of Interest (Select all that apply):</p>
+                            <div class="checkbox-grid">
+                                <div class="checkbox-item"><input type="checkbox" id="ai"> <label for="ai">AI4African
+                                        Health Initiative</label></div>
+                                <div class="checkbox-item"><input type="checkbox" id="med"> <label for="med">Medical
+                                        Training Excellence</label></div>
+                                <div class="checkbox-item"><input type="checkbox" id="out"> <label for="out">Global
+                                        Health Outreach</label></div>
+                                <div class="checkbox-item"><input type="checkbox" id="res"> <label
+                                        for="res">Collaborative Research</label></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label>Tell Us More About Your Interest*</label>
+                            <textarea rows="4" placeholder="Write your ideas, questions..." required></textarea>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 2rem;">
+                            <label>Preferred Time for Engagement</label>
+                            <select>
+                                <option>Select Time</option>
+                                <option>Morning</option>
+                                <option>Afternoon</option>
+                                <option>Evening</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-yellow" style="width: max-content; padding: 0.8rem 2rem;">
+                            Submit <span class="circle-icon-blue" style="margin-left: 0.5rem;"><i
+                                    data-lucide="chevron-right"></i></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support-cta-split">
+        <div class="cta-image-container">
+            <img src="image/Medical Training Excellence/Support Our Mission.jpg" alt="Support Our Mission">
+        </div>
+        <div class="cta-content-container">
+            <div class="cta-inner-content">
+                <h2>Support Our Mission</h2>
+                <p>Your donation helps us expand healthcare access and enhance medical training across underserved
+                    communities.</p>
+                <a href="donate.html" class="btn btn-yellow">
+                    Donate Now!
+                    <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <img src="image/Home/footer logo.png" alt="IME Logo">
+                </a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="past-projects.html">Projects</a></li>
+                    <li><a href="index.html#resources">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy & Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                    International Medical Exchange, Inc.<br>
+                    P.O. Box 4234<br>
+                    Silver Spring, MD 20914<br>
+                    USA
+                </p>
+                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="tel:+13016082224">+1 (301) 608-2224</a>
+                </p>
+                <p style="font-size: 0.9rem;"><a href="mailto:info@ime-inc.org">info@ime-inc.org</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Our Programs</h4>
+                <ul>
+                    <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
+                    <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
+                    <li><a href="global-health-outreach.html">Global Health Outreach</a></li>
+                    <li><a href="collaborative-research.html">Collaborative Research</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Subscribe</h4>
+                <p>Subscribe to our Newsletter</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 International Medical Exchange, Inc. All rights reserved. | Nonprofit Organization
+                Est. 1997</p>
+            <p style="font-size: 0.7rem; color: rgba(255, 255, 255, 0.4); max-width: 800px;">This website uses cookies
+                to enhance your browsing experience and analyze website traffic. For more information, see our <a
+                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

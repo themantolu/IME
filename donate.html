@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponsorship and Donation - International Medical Exchange</title>
+    <meta name="description"
+        content="Your generous contribution will enable IME to expand access to quality healthcare and strengthen medical training in underserved communities.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Global styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Page specific styles -->
+    <link rel="stylesheet" href="donate.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Stripe JS -->
+    <script src="https://js.stripe.com/v3/"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+
+                <!-- About dropdown -->
+                <div class="nav-dropdown">
+                    <a href="about.html">About <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About Us</a>
+                        <a href="about.html#mission-vision">Mission & Vision</a>
+                        <a href="about.html#history">The History of IME</a>
+                        <a href="leadership.html">Our Leadership</a>
+                        <a href="leadership.html#board-of-directors"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
+                        <a href="leadership.html#advisory-council"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
+                    </div>
+                </div>
+
+                <!-- Programs dropdown -->
+                <div class="nav-dropdown">
+                    <a href="index.html#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ai4african-health.html">AI4African Health Initiative</a>
+                        <a href="medical-training-excellence.html">Medical Training Excellence</a>
+                        <a href="global-health-outreach.html">Global Health Outreach</a>
+                        <a href="collaborative-research.html">Collaborative Research</a>
+                    </div>
+                </div>
+
+                <a href="past-projects.html">Projects</a>
+                <a href="partners.html">Partnerships</a>
+                <a href="index.html#resources">Resources</a>
+                <a href="contact.html">Contact</a>
+                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">Donate Now!
+                    <span class="circle-icon"><i data-lucide="chevron-right"></i></span></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+            <a href="index.html">Home</a>
+            <div class="mobile-nav-dropdown">
+                <a href="about.html">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html#mission-vision"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
+                    <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
+                        of IME</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="leadership.html#board-of-directors"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
+                    <a href="leadership.html#advisory-council"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
+                </div>
+            </div>
+            <div class="mobile-nav-dropdown">
+                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                    <a href="global-health-outreach.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global Health Outreach</a>
+                    <a href="collaborative-research.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+                </div>
+            </div>
+            <a href="past-projects.html">Projects</a>
+            <a href="partners.html">Partnerships</a>
+            <a href="index.html#resources">Resources</a>
+            <a href="contact.html">Contact</a>
+            <a href="donate.html" class="btn btn-donate w-full">Donate Now! <span class="circle-icon"><i
+                        data-lucide="chevron-right"></i></span></a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="donate-hero" style="background-image: url('image/Home/Empowerment through Health.jpg');">
+        <div class="donate-hero-overlay"></div>
+        <div class="container relative-z">
+            <h1>Sponsorship and Donation</h1>
+            <p>Your generous contribution will enable IME to expand access to quality healthcare and strengthen medical
+                training in underserved communities.</p>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="donate-impact bg-light">
+        <div class="container">
+            <div class="impact-grid">
+                <div class="impact-content">
+                    <h2>Good Health Empowers Nations</h2>
+                    <p>Sub-Saharan Africa bears a disproportionate burden of disease that continues to erode the
+                        region's social and economic potential. Malaria, HIV/AIDS, tuberculosis, lower respiratory
+                        infections, and diarrheal disease remain the leading causes of preventable death.</p>
+                    <p>Non-communicable diseases such as cardiovascular disease, diabetes, and cancer now account for
+                        nearly 38% of all deaths and are projected to surpass infectious diseases as the leading cause
+                        of mortality by 2030.</p>
+                    <p>The region accounts for 24% of the global disease burden yet receives less than 1% of the world's
+                        health financial resources and has only 3% of the global health workforce.</p>
+                    <p>At IME, we believe that good health is not merely a humanitarian imperative — it is a
+                        foundational element for poverty alleviation and sustainable economic development.</p>
+                </div>
+                <div class="impact-stats">
+                    <div class="stat-box">
+                        <div class="stat-value"><span class="donate-count" data-target="1.3" data-decimals="1">0</span>%
+                        </div>
+                        <div class="stat-desc">Annual GDP reduction in Africa caused by malaria alone</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value"><span class="donate-count" data-target="500">0</span>M</div>
+                        <div class="stat-desc">Workdays lost annually across Africa due to malaria</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value"><span class="donate-count" data-target="38">0</span>%</div>
+                        <div class="stat-desc">Proportion of all deaths in Africa now accounted for by NCDs</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value"><span class="donate-count" data-target="2030">0</span></div>
+                        <div class="stat-desc">Year NCDs projected to become the leading cause of mortality</div>
+                    </div>
+                    <div class="stat-box stat-box-full">
+                        <div class="stat-value">$<span class="donate-count" data-target="127">0</span>B</div>
+                        <div class="stat-desc">Potential additional GDP contribution to Africa by eliminating malaria by
+                            2030 — investing in health is a strategic necessity, not just charity.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Banner -->
+    <section class="donate-quote bg-green text-white">
+        <div class="container">
+            <blockquote>
+                "Investing in health is not just an act of charity; it is a crucial strategic necessity."
+            </blockquote>
+            <cite>— International Medical Exchange, Inc.</cite>
+        </div>
+    </section>
+
+    <!-- Ways to Help Section -->
+    <section class="ways-to-help">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Ways You Can Help</h2>
+                <p>Here are some of the various ways that you and your organization can partner with IME to strengthen
+                    health systems across Africa.</p>
+            </div>
+            <div class="help-cards">
+                <div class="help-card">
+                    <div class="help-icon"><i data-lucide="building-2"></i></div>
+                    <h4>Corporate Sponsors</h4>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon"><i data-lucide="stethoscope"></i></div>
+                    <h4>Medical Supplies</h4>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon"><i data-lucide="book-open"></i></div>
+                    <h4>Training Support</h4>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon"><i data-lucide="heart-handshake"></i></div>
+                    <h4>Individual Giving</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form Section -->
+    <section class="donate-form-section" id="donate">
+        <div class="container">
+            <div class="donate-form-grid">
+                <div class="donate-form-image">
+                    <img src="image/donate/donate.jpg" alt="Healthcare professional helping a patient">
+                </div>
+                <div class="donate-form-container">
+                    <div class="donate-form-header">
+                        <h3>Donate Today</h3>
+                        <p>Choose an amount that feels right for you. Every dollar makes a difference.</p>
+                    </div>
+
+                    <form id="stripeDonationForm" action="process-donation.php" method="POST">
+                        <div class="donation-frequency">
+                            <label class="freq-btn active">
+                                <input type="radio" name="frequency" value="one-time" checked>
+                                One-Time
+                            </label>
+                            <label class="freq-btn">
+                                <input type="radio" name="frequency" value="monthly">
+                                Monthly
+                            </label>
+                            <label class="freq-btn">
+                                <input type="radio" name="frequency" value="annually">
+                                Annually
+                            </label>
+                        </div>
+
+                        <div class="donation-amounts">
+                            <button type="button" class="amount-btn" data-amount="5000">$5000</button>
+                            <button type="button" class="amount-btn" data-amount="3000">$3000</button>
+                            <button type="button" class="amount-btn" data-amount="1000">$1000</button>
+                            <button type="button" class="amount-btn" data-amount="500">$500</button>
+                            <button type="button" class="amount-btn" data-amount="300">$300</button>
+                            <button type="button" class="amount-btn" data-amount="200">$200</button>
+                            <button type="button" class="amount-btn" data-amount="100">$100</button>
+                            <button type="button" class="amount-btn" data-amount="50">$50</button>
+                        </div>
+
+                        <div class="custom-amount-wrapper">
+                            <input type="number" id="customAmount" name="customAmount" placeholder="Enter Custom Amount"
+                                min="1" step="1">
+                            <div class="currency-selector">
+                                <select name="currency" id="currency">
+                                    <option value="usd">USD</option>
+                                    <option value="eur">EUR</option>
+                                    <option value="gbp">GBP</option>
+                                    <option value="zar">ZAR</option>
+                                    <option value="ngn">NGN</option>
+                                    <option value="kes">KES</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <input type="hidden" name="amount" id="finalAmount" value="">
+
+                        <button type="submit" class="btn btn-donate-submit w-full" id="submitDonationBtn">
+                            Donate <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
+                        </button>
+
+                        <div class="donate-footer-info">
+                            <p><i data-lucide="lock"></i> Secure, encrypted transaction. Your data is safe.</p>
+                            <p>501(c)(3) Tax-Exempt Organization - EIN is 93-3471116</p>
+                            <p>All donations are tax-deductible to the extent permitted by applicable law.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <img src="image/Home/footer logo.png" alt="IME Logo">
+                </a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="past-projects.html">Projects</a></li>
+                    <li><a href="index.html#resources">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy & Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                    International Medical Exchange, Inc.<br>
+                    P.O. Box 4234<br>
+                    Silver Spring, MD 20914<br>
+                    USA
+                </p>
+                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="tel:+13016082224">+1 (301) 608-2224</a>
+                </p>
+                <p style="font-size: 0.9rem;"><a href="mailto:info@ime-inc.org">info@ime-inc.org</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Our Programs</h4>
+                <ul>
+                    <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
+                    <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
+                    <li><a href="global-health-outreach.html">Global Health Outreach</a></li>
+                    <li><a href="collaborative-research.html">Collaborative Research</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Subscribe</h4>
+                <p>Subscribe to our Newsletter</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 International Medical Exchange, Inc. All rights reserved. | Nonprofit Organization
+                Est. 1997</p>
+            <p style="font-size: 0.7rem; color: rgba(255, 255, 255, 0.4); max-width: 800px;">This website uses cookies
+                to enhance your browsing experience and analyze website traffic. For more information, see our <a
+                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+    </footer>
+
+    <script src="donate.js"></script>
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

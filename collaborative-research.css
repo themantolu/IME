@@ -1,0 +1,344 @@
+/* Collaborative Research Styles */
+
+/* --- Hero Section --- */
+.research-hero {
+    position: relative;
+    height: 400px;
+    background-image: url('image/Collaborative Research/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    padding-top: 80px;
+}
+
+.research-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(20, 190, 217, 0.85) 0%, rgba(20, 190, 217, 0.6) 100%);
+    z-index: 1;
+}
+
+.research-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.research-hero h1 {
+    color: #fff;
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.ldr-breadcrumb {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* --- Reimagining Section --- */
+.reimagining-section {
+    padding: 6rem 0 3rem 0;
+    background-color: #ebedf0;
+}
+
+.reimagining-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+@media (min-width: 992px) {
+    .reimagining-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.reimagining-content h1 {
+    font-size: 36px;
+    color: #1954ac;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.reimagining-content h2 {
+    font-size: 20px;
+    color: var(--primary-cyan);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.reimagining-content p {
+    font-size: 16px;
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+}
+
+.reimagining-image img {
+    width: 100%;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Excellence Cards Section --- */
+.excellence-section {
+    padding: 3rem 0 6rem 0;
+    background-color: #ebedf0;
+    color: var(--text-dark);
+    text-align: center;
+}
+
+.excellence-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.excellence-card {
+    background: #1954AC;
+    padding: 2.5rem 2rem;
+    border-radius: 1rem;
+    color: var(--white);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.excellence-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    background: var(--primary-cyan);
+}
+
+.excellence-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: var(--primary-yellow);
+    color: #1954AC;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.excellence-icon i {
+    width: 24px;
+    height: 24px;
+}
+
+.excellence-card h4 {
+    font-size: 1.25rem;
+    margin: 0;
+    color: var(--white);
+    line-height: 1.3;
+}
+
+.excellence-card p {
+    font-size: 16px;
+    color: var(--white);
+    opacity: 0.9;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.partnership-message {
+    color: var(--text-main);
+    max-width: 900px;
+    margin: 3rem auto 0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* --- Inquiry Section --- */
+.inquiry-section {
+    padding: 6rem 0;
+    background-color: var(--bg-light);
+}
+
+.inquiry-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+}
+
+@media (min-width: 992px) {
+    .inquiry-grid {
+        grid-template-columns: 0.8fr 1.2fr;
+    }
+}
+
+.inquiry-info h2 {
+    font-size: 2.25rem;
+    color: var(--primary-navy);
+    margin-bottom: 2rem;
+    max-width: 450px;
+}
+
+.inquiry-info p {
+    margin-bottom: 3rem;
+    font-size: 16px;
+    max-width: 450px;
+}
+
+.cta-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cta-link-btn {
+    background-color: #22C55E;
+    color: var(--white);
+    padding: 1.25rem 2rem;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-link-btn:hover {
+    background-color: var(--primary-green-hover);
+    transform: translateX(10px);
+}
+
+.cta-link-btn .icon-box-sm {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--white);
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inquiry-form-card {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+}
+
+.inquiry-form-card h3 {
+    margin-bottom: 1rem;
+    font-size: 20px;
+    color: #1954AC;
+}
+
+.inquiry-form-card p {
+    margin-bottom: 2.5rem;
+    font-size: 16px;
+    color: var(--text-main);
+}
+
+.form-group-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 640px) {
+    .form-group-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 767px) {
+    .research-hero h1 {
+        font-size: 27px !important;
+    }
+
+    .reimagining-content h1,
+    .inquiry-info h2 {
+        font-size: 27px !important;
+    }
+
+    .reimagining-content p,
+    .excellence-card p,
+    .partnership-message,
+    .inquiry-info p,
+    .inquiry-form-card p {
+        font-size: 14px !important;
+    }
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-cyan);
+}
+
+.checkbox-group {
+    margin-bottom: 1.5rem;
+}
+
+.checkbox-group p {
+    margin-bottom: 13px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 13px;
+}
+
+.checkbox-item input {
+    width: auto;
+}
+
+.submit-btn {
+    width: 100%;
+    justify-content: space-between;
+    padding: 1rem 1rem 1rem 2rem;
+    margin-top: 1rem;
+}
