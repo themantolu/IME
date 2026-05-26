@@ -20,10 +20,24 @@
     <link rel="stylesheet" href="contact.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
 </head>
 
 <body>
-    <!-- Navigation -->
+        <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
@@ -60,10 +74,17 @@
                 </div>
                 <a href="past-projects.html">Projects</a>
                 <a href="partners.html">Partnerships</a>
-                <a href="index.html#resources">Resources</a>
+                
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+                
                 <a href="contact.html">Contact</a>
-                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">Donate Now!
-                    <span class=" circle-icon"><i data-lucide="chevron-right"></i></span></a>
+                <a href="#XUCGBZUB" style="display: none"></a>
             </div>
             <button class="mobile-toggle" aria-label="Toggle menu">
                 <i data-lucide="menu"></i>
@@ -105,10 +126,17 @@
             </div>
             <a href="past-projects.html">Projects</a>
             <a href="partners.html">Partnerships</a>
-            <a href="index.html#resources">Resources</a>
+            
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            
             <a href="contact.html">Contact</a>
-            <a href="donate.html" class="btn btn-donate w-full">Donate Now! <span class="circle-icon"><i
-                        data-lucide="chevron-right"></i></span></a>
+            <a href="#XUCGBZUB" style="display: none"></a>
         </div>
     </nav>
 
@@ -116,8 +144,10 @@
     <section class="profile-hero">
         <div class="container">
             <h1>Dr. Sylvanus A. Ayeni</h1>
-            <nav class="projects-breadcrumb" aria-label="Breadcrumb" style="justify-content: center;">
+                        <nav class="projects-breadcrumb" aria-label="Breadcrumb" style="justify-content: center;">
                 <a href="index.html">Home</a>
+                <span><i data-lucide="chevron-right"></i></span>
+                <a href="leadership.html">Our Leadership</a>
                 <span><i data-lucide="chevron-right"></i></span>
                 <a href="dr-sylvanus-a-ayeni.html" style="color:#fff;">Dr. Sylvanus A. Ayeni</a>
             </nav>
@@ -134,6 +164,8 @@
             <div class="profile-content-col">
                 <h2 class="profile-name">Dr. Sylvanus A. Ayeni</h2>
                 <h4 class="profile-role">Director</h4>
+                
+                <hr class="profile-divider">
 
                 <div class="profile-bio">
                     <p>Dr. Sylvanus Adetokunboh Ayeni is president and founder of Pan Africa Children Advocacy Watch
@@ -159,7 +191,7 @@
         </div>
     </section>
 
-    <!-- Support Mission Section -->
+        <!-- Support Mission Section -->
     <section class="support-cta-split">
         <div class="cta-image-container">
             <img src="image/contact/Support Our Mission.jpg" alt="Support Our Mission">
@@ -169,10 +201,7 @@
                 <h2>Support Our Mission</h2>
                 <p>Your donation helps us expand healthcare access and enhance medical training across underserved
                     communities.</p>
-                <a href="donate.html" class="btn btn-yellow">
-                    Donate Now!
-                    <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
-                </a>
+                <a href="#XURMSUVU" style="display: none"></a>
             </div>
         </div>
     </section>
@@ -199,9 +228,9 @@
                 <ul>
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="past-projects.html">Projects</a></li>
-                    <li><a href="index.html#resources">Resources</a></li>
+                    <li><a href="blog.html">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="#">Privacy & Policy</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
                 </ul>
             </div>
             <div class="footer-col">
@@ -241,7 +270,7 @@
                 to enhance your browsing experience and analyze website traffic. We use essential cookies for site
                 functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
                 preferences. You can manage cookie settings through your browser. For more information, see our <a
-                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
         </div>
     </footer>
 

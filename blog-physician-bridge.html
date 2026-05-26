@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bridge: Connecting African and Diaspora Physicians - IME Blog</title>
+    <meta name="description" content="Connecting African and Diaspora Physicians">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Global styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Blog page dedicated styles -->
+    <link rel="stylesheet" href="blog.css">
+    <!-- font-awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════
+     NAVIGATION
+    ════════════════════════════════════════ -->
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img"
+                    onerror="this.style.display='none'">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+
+                <!-- About dropdown -->
+                <div class="nav-dropdown">
+                    <a href="about.html">About <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About Us</a>
+                        <a href="about.html#mission-vision">Mission & Vision</a>
+                        <a href="about.html#history">The History of IME</a>
+                        <a href="leadership.html">Our Leadership</a>
+                        <a href="leadership.html#board-of-directors"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
+                        <a href="leadership.html#advisory-council"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
+                    </div>
+                </div>
+
+                <!-- Programs dropdown -->
+                <div class="nav-dropdown">
+                    <a href="index.html#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ai4african-health.html">AI4African Health Initiative</a>
+                        <a href="medical-training-excellence.html">Medical Training Excellence</a>
+                        <a href="global-health-outreach.html">Global Health Outreach</a>
+                        <a href="collaborative-research.html">Collaborative Research</a>
+                    </div>
+                </div>
+                <a href="past-projects.html">Projects</a>
+                <a href="partners.html">Partnerships</a>
+
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#" class="active">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+
+                <a href="contact.html">Contact</a>
+                <a href="#XUCGBZUB" style="display: none"></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+            <a href="index.html">Home</a>
+            <div class="mobile-nav-dropdown">
+                <a href="about.html">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html#mission-vision"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
+                    <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
+                        of IME</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="leadership.html#board-of-directors"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
+                    <a href="leadership.html#advisory-council"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
+                </div>
+            </div>
+            <div class="mobile-nav-dropdown">
+                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                    <a href="global-health-outreach.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global Health Outreach</a>
+                    <a href="collaborative-research.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+                </div>
+            </div>
+            <a href="past-projects.html">Projects</a>
+            <a href="partners.html">Partnerships</a>
+
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#" class="active">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+
+            <a href="contact.html">Contact</a>
+            <a href="#XUCGBZUB" style="display: none"></a>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════
+     HERO BANNER
+    ════════════════════════════════════════ -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>The Bridge: Connecting African and Diaspora Physicians</h1>
+            <nav class="projects-breadcrumb" aria-label="Breadcrumb" style="justify-content: center;">
+                <a href="index.html">Home</a>
+                <span><i data-lucide="chevron-right"></i></span>
+                <a href="blog.html">Blog</a>
+                <span><i data-lucide="chevron-right"></i></span>
+                <a href="blog-physician-bridge.html" style="color:#fff;">Story</a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     BLOG ARTICLE SECTION
+    ════════════════════════════════════════ -->
+    <main class="bg-light">
+        <div class="blog-post-container">
+            <article class="blog-post-article">
+                <div class="blog-post-hero-img">
+                    <img src="image/blog/The Bridge.jpg" alt="The Bridge: Connecting African and Diaspora Physicians">
+                </div>
+                <div class="blog-post-content">
+
+                    <header class="blog-post-header">
+                        <span class="blog-post-tag">Exchanges</span>
+                        <h2 class="blog-post-title">The Bridge: Connecting African and Diaspora Physicians</h2>
+                        <div class="blog-post-meta">
+                            <span><i data-lucide="calendar"></i> May 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                            <span><i data-lucide="clock"></i> 4 min read</span>
+                        </div>
+                    </header>
+
+                    <div class="blog-post-body">
+                        <blockquote>
+                            <p>"This is not aid. It is exchange. Both sides bring expertise. Both sides learn. Both
+                                sides return home stronger than they arrived. The bridge between African physicians and
+                                their counterparts in the African diaspora is IME's founding purpose."</p>
+                        </blockquote>
+
+                        <p>Since 1997, IME has operated on a conviction that has only grown stronger with time: the most
+                            powerful force in global health is not technology, not funding, and not policy — though all
+                            three matter. It is the connection between people who share a commitment and a context.</p>
+                        <p>The bridge between African physicians and their counterparts in the African diaspora —
+                            particularly African American physicians in the United States — is IME's founding purpose.
+                            It remains the foundation on which everything else is built.</p>
+                        <p>Physician exchanges are often described as capacity building — a one-way flow of expertise
+                            from well-resourced settings to under-resourced ones. That framing is incomplete, and in
+                            some respects, inaccurate.</p>
+                        <p>When an African American physician spends time at a teaching hospital in Lusaka or Accra,
+                            they encounter clinical presentations, disease patterns, and resource-constrained diagnostic
+                            challenges that their U.S. training never covered. The learning is real, and it travels back
+                            with them — enriching their practice, their teaching, and their research.</p>
+                        <p>When an African physician engages with diaspora colleagues, they gain access to professional
+                            networks, publication pathways, and career development opportunities that strengthen their
+                            institutions when they return. The investment stays on the continent.</p>
+                        <p>IME's academic network gives structure to this exchange model. Morgan State University's
+                            School of Community Health & Policy brings a deep commitment to community-engaged research.
+                            Lusaka Apex Medical University and The University of Lusaka provide the Zambian anchor.
+                            Ashesi University in Ghana and The University of Ghana College of Health Sciences extend
+                            that academic footprint into West Africa, contributing research capacity and training.</p>
+                        <p>The paternalistic model of global health — experts from the Global North arriving to solve
+                            problems for the Global South — is operationally ineffective. Solutions designed without
+                            local input rarely survive contact with local reality. IME's model inverts that logic. The
+                            expertise that matters most is the expertise that lives in the communities being served. The
+                            role of the exchange is to amplify that expertise.</p>
+                        <p>When a student at Ashesi University has access to mentors from the NMA/W. Montague Cobb
+                            Health Institute, or when a young physician in Zambia participates in an exchange with
+                            Morgan State, the impact shapes career trajectories, builds professional networks, and
+                            sustains healthcare capacity for decades.</p>
+
+                        <div class="blog-post-cta">
+                            <h5>Let's start a conversation</h5>
+                            <p>If you or your institution would like to partner with IME, share research, or explore
+                                collaborative telemedicine models, we'd love to hear from you. Contact us today at <a
+                                    href="mailto:info@ime-inc.org">info@ime-inc.org</a> or <a
+                                    href="mailto:contact@ime-inc.org">contact@ime-inc.org</a>.</p>
+                        </div>
+                    </div>
+
+
+                    <!-- Related Posts Section -->
+                    <div class="related-posts-section">
+                        <h3 class="related-posts-heading">Recommended Reading</h3>
+                        <div class="related-posts-grid">
+                            <a href="blog-trust-digital-health.html" class="related-post-card">
+                                <div class="related-post-img-wrap">
+                                    <img src="image/About Us/The History of IME.jpg"
+                                        alt="Building Trust in Digital Health: The Standards That Make Innovation Safe">
+                                    <span class="related-post-tag">Standards</span>
+                                </div>
+                                <div class="related-post-content">
+                                    <div class="related-post-meta">
+                                        <span><i data-lucide="calendar"></i> June 2026</span>
+                                    </div>
+                                    <h4 class="related-post-title">Building Trust in Digital Health: The Standards That
+                                        Make Innovation Safe</h4>
+                                    <span class="related-post-link">
+                                        Read Story <i data-lucide="arrow-right"></i>
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="blog-road-to-2027.html" class="related-post-card">
+                                <div class="related-post-img-wrap">
+                                    <img src="image/Privacy/banner.jpg"
+                                        alt="What's Next: The Road to 2027: The Questions IME Is Asking">
+                                    <span class="related-post-tag">Road to 2027</span>
+                                </div>
+                                <div class="related-post-content">
+                                    <div class="related-post-meta">
+                                        <span><i data-lucide="calendar"></i> July 2026</span>
+                                    </div>
+                                    <h4 class="related-post-title">What's Next: The Road to 2027: The Questions IME Is
+                                        Asking</h4>
+                                    <span class="related-post-link">
+                                        Read Story <i data-lucide="arrow-right"></i>
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="blog-home-refresh.html" class="related-post-card">
+                                <div class="related-post-img-wrap">
+                                    <img src="image/past projects/The History of IME.jpg"
+                                        alt="Our Digital Home Gets a Refresh">
+                                    <span class="related-post-tag">Insights</span>
+                                </div>
+                                <div class="related-post-content">
+                                    <div class="related-post-meta">
+                                        <span><i data-lucide="calendar"></i> September 2025</span>
+                                    </div>
+                                    <h4 class="related-post-title">Our Digital Home Gets a Refresh</h4>
+                                    <span class="related-post-link">
+                                        Read Story <i data-lucide="arrow-right"></i>
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <footer class="blog-post-footer-nav">
+                        <a href="blog.html" class="btn-back-blog">
+                            <i data-lucide="chevron-left"></i> Back to Blog
+                        </a>
+                        <div class="social-share">
+                            <a href="#" style="margin-right: 10px; color: #64748b;"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                            <a href="#" style="margin-right: 10px; color: #64748b;"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="#" style="color: #64748b;"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </footer>
+
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- ═══════════════════════════════════════
+     SUPPORT OUR MISSION
+    ════════════════════════════════════════ -->
+    <!-- Support Mission Split -->
+    <section class="about-support-split">
+        <div class="about-support-img"></div>
+        <div class="about-support-content">
+            <h2>Support Our Mission</h2>
+            <p>Your donation helps us expand healthcare access and enhance medical training across underserved
+                communities.</p>
+            <a href="#XURMSUVU" style="display: none"></a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     FOOTER
+    ════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <img src="image/Home/footer logo.png" alt="IME Logo">
+                </a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="past-projects.html">Projects</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                    International Medical Exchange, Inc.<br>
+                    P.O. Box 4234<br>
+                    Silver Spring, MD 20914<br>
+                    USA
+                </p>
+                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="tel:+13016082224">+1 (301) 608-2224</a>
+                </p>
+                <p style="font-size: 0.9rem;"><a href="mailto:info@ime-inc.org">info@ime-inc.org</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Our Programs</h4>
+                <ul>
+                    <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
+                    <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
+                    <li><a href="global-health-outreach.html">Global Health Outreach</a></li>
+                    <li><a href="collaborative-research.html">Collaborative Research</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Subscribe</h4>
+                <p>Subscribe to our Newsletter</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 International Medical Exchange, Inc. All rights reserved. | Nonprofit Organization
+                Est. 1997</p>
+            <p style="font-size: 0.7rem; color: rgba(255, 255, 255, 0.4); max-width: 800px;">This website uses cookies
+                to enhance your browsing experience and analyze website traffic. We use essential cookies for site
+                functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
+                preferences. You can manage cookie settings through your browser. For more information, see our <a
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+    </footer>
+
+    <!-- Lucide icons and basic nav toggle scripts -->
+    <script>
+        lucide.createIcons();
+
+        // Navbar scroll shadow
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Nav toggle
+        const toggleBtn = document.querySelector('.mobile-toggle');
+        const mobileNav = document.querySelector('.mobile-nav');
+        if (toggleBtn && mobileNav) {
+            toggleBtn.addEventListener('click', () => {
+                mobileNav.classList.toggle('active');
+            });
+        }
+    </script>
+</body>
+
+</html>

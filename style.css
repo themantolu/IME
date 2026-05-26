@@ -8,7 +8,7 @@
     /* light blue tint */
     --primary-green: #10b981;
     --primary-green-hover: #059669;
-    --text-main: #475569;
+    --text-main: #000000;
     --text-dark: #1e293b;
     --bg-light: #f8fafc;
     --bg-cyan-light: #f0fdfa;
@@ -290,7 +290,7 @@ ul {
 }
 
 .nav-links a {
-    color: #64748b;
+    color: #000000;
     transition: color 0.3s;
     position: relative;
     padding-bottom: 0.25rem;
@@ -1700,6 +1700,24 @@ ul {
 
 /* --- Mobile Typography --- */
 @media (max-width: 767px) {
+
+    .blog-hero h1,
+    .projects-hero h1,
+    .profile-hero h1,
+    .privacy-hero h1,
+    .partners-hero h1,
+    .training-hero h1,
+    .leadership-hero h1,
+    .outreach-hero h1,
+    .research-hero h1,
+    .contact-hero h1,
+    .donate-hero h1,
+    .ai-hero h1,
+    .about-hero h1,
+    .hero-content h1,
+    [class*="-hero"] h1 {
+        font-size: 35px !important;
+    }
 
     .welcome-text-wrapper h2,
     .cta-box h2,

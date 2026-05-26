@@ -3,7 +3,7 @@
 /* --- Hero Section --- */
 .ai-hero {
     position: relative;
-    height: 400px;
+    height: 380px;
     background-image: url('image/AI4africa/banner.jpg');
     background-size: cover;
     background-position: center;
@@ -20,7 +20,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, rgba(20, 190, 217, 0.85) 0%, rgba(20, 190, 217, 0.6) 100%);
+    background: linear-gradient(135deg, rgba(25, 84, 172, 0.88) 0%, rgba(20, 190, 217, 0.7) 100%);
     z-index: 1;
 }
 

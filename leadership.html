@@ -19,7 +19,20 @@
     <!-- Leadership page dedicated styles -->
     <link rel="stylesheet" href="leadership.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
 </head>
 
 <body>
@@ -27,10 +40,12 @@
     <!-- ═══════════════════════════════════════
      NAVIGATION
     ════════════════════════════════════════ -->
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img"
+                    onerror="this.style.display='none'">
             </a>
             <div class="nav-links">
                 <a href="index.html">Home</a>
@@ -39,10 +54,10 @@
                 <div class="nav-dropdown">
                     <a href="about.html" class="active">About <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
-                        <a href="about.html">About Us</a>
+                        <a href="about.html" class="active">About Us</a>
                         <a href="about.html#mission-vision">Mission & Vision</a>
                         <a href="about.html#history">The History of IME</a>
-                        <a href="leadership.html" class="active">Our Leadership</a>
+                        <a href="leadership.html">Our Leadership</a>
                         <a href="leadership.html#board-of-directors"
                             style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
                         <a href="leadership.html#advisory-council"
@@ -62,21 +77,27 @@
                 </div>
                 <a href="past-projects.html">Projects</a>
                 <a href="partners.html">Partnerships</a>
-                <a href="index.html#resources">Resources</a>
+
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+
                 <a href="contact.html">Contact</a>
-                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">
-                    Donate Now!
-                    <span class="circle-icon"><i data-lucide="chevron-right"></i></span>
-                </a>
+                <a href="#XUCGBZUB" style="display: none"></a>
             </div>
-            <button class="mobile-toggle" aria-label="Toggle navigation menu">
+            <button class="mobile-toggle" aria-label="Toggle menu">
                 <i data-lucide="menu"></i>
             </button>
         </div>
+        <!-- Mobile Nav -->
         <div class="mobile-nav">
             <a href="index.html">Home</a>
             <div class="mobile-nav-dropdown">
-                <a href="about.html">About <i data-lucide="chevron-down"
+                <a href="about.html" class="active">About <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
                     <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
@@ -84,8 +105,8 @@
                         style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
                     <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
                         of IME</a>
-                    <a href="leadership.html" class="active"
-                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our Leadership</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
                     <a href="leadership.html#board-of-directors"
                         style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
                     <a href="leadership.html#advisory-council"
@@ -108,12 +129,17 @@
             </div>
             <a href="past-projects.html">Projects</a>
             <a href="partners.html">Partnerships</a>
-            <a href="index.html#resources">Resources</a>
-            <a href="index.html#contact">Contact</a>
-            <a href="donate.html" class="btn btn-donate w-full">
-                Donate Now!
-                <span class="circle-icon"><i data-lucide="chevron-right"></i></span>
-            </a>
+
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+
+            <a href="contact.html">Contact</a>
+            <a href="#XUCGBZUB" style="display: none"></a>
         </div>
     </nav>
 
@@ -126,7 +152,7 @@
             <nav class="ldr-breadcrumb" aria-label="Breadcrumb" style="justify-content: center;">
                 <a href="index.html">Home</a>
                 <span><i data-lucide="chevron-right"></i></span>
-                <a href="about.html">About</a>
+                <a href="about.html" class="active">About</a>
                 <span><i data-lucide="chevron-right"></i></span>
                 <span style="color:#fff;">Our Leadership</span>
             </nav>
@@ -298,7 +324,7 @@
             <!-- 18 cards: 4 per row, last row (2 cards) centred -->
             <div class="ldr-grid-4-centered">
                 <!-- Row 1 -->
-                <a href="#advisory-council" class="ldr-card">
+                <a href="mr-anderson-lungu.html" class="ldr-card">
                     <img src="image/Leadership/Mr. Anderson Lungu.jpg" alt="Mr. Anderson Lungu">
                     <div class="ldr-card-info">
                         <div>
@@ -308,7 +334,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="mr-conrad-a-clyburn.html" class="ldr-card">
                     <img src="image/Leadership/Mr. Conrad A. Clyburn.jpg" alt="Mr. Conrad A. Clyburn">
                     <div class="ldr-card-info">
                         <div>
@@ -318,7 +344,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-ghazal-hassan.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Ghazal Hassan.jpg" alt="Dr. Ghazal Hassan">
                     <div class="ldr-card-info">
                         <div>
@@ -328,7 +354,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-jocelyn-turner-musa.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Jocelyn Turner-Musa.jpg" alt="Dr. Jocelyn Turner-Musa">
                     <div class="ldr-card-info">
                         <div>
@@ -339,7 +365,7 @@
                     </div>
                 </a>
                 <!-- Row 2 -->
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-josiah-k-halm.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Josiah K. Halm.jpg" alt="Dr. Josiah K. Halm">
                     <div class="ldr-card-info">
                         <div>
@@ -349,7 +375,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-lejeune-y-lockett.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Lejeune Y. Lockett.jpg" alt="Dr. Lejeune Y. Lockett">
                     <div class="ldr-card-info">
                         <div>
@@ -359,7 +385,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="mr-leroy-ngoma.html" class="ldr-card">
                     <img src="image/Leadership/Mr. Leroy Ngoma.jpg" alt="Mr. Leroy Ngoma">
                     <div class="ldr-card-info">
                         <div>
@@ -369,7 +395,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="ms-marang-matlala.html" class="ldr-card">
                     <img src="image/Leadership/Ms. Marang Matlala.jpg" alt="Ms. Marang Matlala">
                     <div class="ldr-card-info">
                         <div>
@@ -380,7 +406,7 @@
                     </div>
                 </a>
                 <!-- Row 3 -->
-                <a href="#advisory-council" class="ldr-card">
+                <a href="mr-malcolm-clyburn.html" class="ldr-card">
                     <img src="image/Leadership/Mr. Malcolm Clyburn.jpg" alt="Mr. Malcolm Clyburn">
                     <div class="ldr-card-info">
                         <div>
@@ -400,7 +426,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-michael-t-nettles.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Michael T. Nettles.jpg" alt="Dr. Michael T. Nettles">
                     <div class="ldr-card-info">
                         <div>
@@ -410,7 +436,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="prof-modest-mulenga.html" class="ldr-card">
                     <img src="image/Leadership/Prof. Modest Mulenga.jpg" alt="Prof. Modest Mulenga">
                     <div class="ldr-card-info">
                         <div>
@@ -421,7 +447,7 @@
                     </div>
                 </a>
                 <!-- Row 4 -->
-                <a href="#advisory-council" class="ldr-card">
+                <a href="mr-phemi-kgomongwe.html" class="ldr-card">
                     <img src="image/Leadership/Mr. Phemi Kgomongwe.jpg" alt="Mr. Phemi Kgomongwe">
                     <div class="ldr-card-info">
                         <div>
@@ -431,7 +457,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-rajeev-rao-eashwari.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Rajeev Rao Eashwari.jpg" alt="Dr. Rajeev Rao Eashwari">
                     <div class="ldr-card-info">
                         <div>
@@ -441,7 +467,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-randall-c-morgan-jr.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Randall C. Morgan, Jr..jpg" alt="Dr. Randall C. Morgan, Jr.">
                     <div class="ldr-card-info">
                         <div>
@@ -451,7 +477,7 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-raymond-t-terry-sr.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Raymond T. Terry Sr..jpg" alt="Dr. Raymond T. Terry Sr.">
                     <div class="ldr-card-info">
                         <div>
@@ -462,7 +488,7 @@
                     </div>
                 </a>
                 <!-- Row 5 — 2 cards, centred automatically -->
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-robert-nettey.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Robert Nettey.jpg" alt="Dr. Robert Nettey">
                     <div class="ldr-card-info">
                         <div>
@@ -472,11 +498,21 @@
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
                     </div>
                 </a>
-                <a href="#advisory-council" class="ldr-card">
+                <a href="dr-marlon-d-joseph.html" class="ldr-card">
                     <img src="image/Leadership/Dr. Marlon D. Joseph.jpg" alt="Dr. Marlon D. Joseph">
                     <div class="ldr-card-info">
                         <div>
                             <h5>Dr. Marlon D. Joseph</h5>
+                            <p>AI &amp; Program Advisory Council</p>
+                        </div>
+                        <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
+                    </div>
+                </a>
+                <a href="Dr.-Moses-Oluwayemi.html" class="ldr-card">
+                    <img src="image/Leadership/Dr. Moses Oluwayemi.jpg" alt="Dr. Marlon D. Joseph">
+                    <div class="ldr-card-info">
+                        <div>
+                            <h5>Dr. Moses Oluwayemi</h5>
                             <p>AI &amp; Program Advisory Council</p>
                         </div>
                         <div class="ldr-arrow-btn"><i data-lucide="chevron-right"></i></div>
@@ -495,14 +531,7 @@
             <h2>Support Our Mission</h2>
             <p>Your donation helps us expand healthcare access and enhance medical training across underserved
                 communities.</p>
-            <a href="index.html#contact" class="btn btn-yellow"
-                style="display:inline-flex; align-items:center; gap:0.75rem; width:max-content;">
-                Donate Now!
-                <span
-                    style="background-color:var(--primary-navy); width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center;">
-                    <i data-lucide="chevron-right" style="width:16px; height:16px; color:var(--primary-yellow);"></i>
-                </span>
-            </a>
+            <a href="#XURMSUVU" style="display: none"></a>
         </div>
     </section>
 
@@ -527,11 +556,11 @@
             <div class="footer-col">
                 <h4>Quick Links</h4>
                 <ul>
-                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
                     <li><a href="past-projects.html">Projects</a></li>
-                    <li><a href="index.html#resources">Resources</a></li>
+                    <li><a href="blog.html">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="#">Privacy & Policy</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
                 </ul>
             </div>
             <div class="footer-col">
@@ -571,7 +600,7 @@
                 to enhance your browsing experience and analyze website traffic. We use essential cookies for site
                 functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
                 preferences. You can manage cookie settings through your browser. For more information, see our <a
-                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
         </div>
     </footer>
 

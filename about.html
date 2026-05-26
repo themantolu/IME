@@ -21,6 +21,20 @@
     <!-- font-awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
 </head>
 
 <body>
@@ -28,10 +42,12 @@
     <!-- ═══════════════════════════════════════
      NAVIGATION  (identical to index.html)
 ════════════════════════════════════════ -->
+        <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img"
+                    onerror="this.style.display='none'">
             </a>
             <div class="nav-links">
                 <a href="index.html">Home</a>
@@ -59,30 +75,34 @@
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
                         <a href="global-health-outreach.html">Global Health Outreach</a>
                         <a href="collaborative-research.html">Collaborative Research</a>
-
                     </div>
                 </div>
                 <a href="past-projects.html">Projects</a>
                 <a href="partners.html">Partnerships</a>
-                <a href="index.html#resources">Resources</a>
+                
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+                
                 <a href="contact.html">Contact</a>
-                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">
-                    Donate Now!
-                    <span class="circle-icon"><i data-lucide="chevron-right"></i></span>
-                </a>
+                <a href="#XUCGBZUB" style="display: none"></a>
             </div>
-            <button class="mobile-toggle" aria-label="Toggle navigation menu">
+            <button class="mobile-toggle" aria-label="Toggle menu">
                 <i data-lucide="menu"></i>
             </button>
         </div>
+        <!-- Mobile Nav -->
         <div class="mobile-nav">
             <a href="index.html">Home</a>
             <div class="mobile-nav-dropdown">
                 <a href="about.html" class="active">About <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
-                    <a href="about.html" class="active"
-                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
                     <a href="about.html#mission-vision"
                         style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
                     <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
@@ -95,23 +115,33 @@
                         style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
                 </div>
             </div>
-            <a href="index.html#programs">Programs</a>
-            <a href="ai4african-health.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African
-                Health Initiative</a>
-            <a href="medical-training-excellence.html"
-                style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
-            <a href="global-health-outreach.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global
-                Health Outreach</a>
-            <a href="collaborative-research.html"
-                style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+            <div class="mobile-nav-dropdown">
+                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                    <a href="global-health-outreach.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global Health Outreach</a>
+                    <a href="collaborative-research.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+                </div>
+            </div>
             <a href="past-projects.html">Projects</a>
             <a href="partners.html">Partnerships</a>
-            <a href="index.html#resources">Resources</a>
-            <a href="index.html#contact">Contact</a>
-            <a href="donate.html" class="btn btn-donate w-full">
-                Donate Now!
-                <span class="circle-icon"><i data-lucide="chevron-right"></i></span>
-            </a>
+            
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            
+            <a href="contact.html">Contact</a>
+            <a href="#XUCGBZUB" style="display: none"></a>
         </div>
     </nav>
 
@@ -348,16 +378,14 @@
     <!-- ═══════════════════════════════════════
      SUPPORT OUR MISSION
 ════════════════════════════════════════ -->
+        <!-- Support Mission Split -->
     <section class="about-support-split">
         <div class="about-support-img"></div>
         <div class="about-support-content">
             <h2>Support Our Mission</h2>
             <p>Your donation helps us expand healthcare access and enhance medical training across underserved
                 communities.</p>
-            <a href="donate.html" class="btn btn-yellow">
-                Donate Now!
-                <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
-            </a>
+            <a href="#XURMSUVU" style="display: none"></a>
         </div>
     </section>
 
@@ -382,11 +410,11 @@
             <div class="footera-col">
                 <h4>Quick Links</h4>
                 <ul>
-                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
                     <li><a href="past-projects.html">Projects</a></li>
-                    <li><a href="index.html#resources">Resources</a></li>
+                    <li><a href="blog.html">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="#">Privacy & Policy</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
                 </ul>
             </div>
             <div class="footera-col">
@@ -426,7 +454,7 @@
                 to enhance your browsing experience and analyze website traffic. We use essential cookies for site
                 functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
                 preferences. You can manage cookie settings through your browser. For more information, see our <a
-                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
         </div>
     </footer>
     <script>

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Resources - International Medical Exchange</title>
+    <meta name="description"
+        content="Explore resources, insights, and stories from International Medical Exchange (IME). Read about global health, technology integrations, and capacity building.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Global styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Blog page dedicated styles -->
+    <link rel="stylesheet" href="blog.css">
+    <!-- font-awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════
+     NAVIGATION
+    ════════════════════════════════════════ -->
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img"
+                    onerror="this.style.display='none'">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+
+                <!-- About dropdown -->
+                <div class="nav-dropdown">
+                    <a href="about.html">About <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About Us</a>
+                        <a href="about.html#mission-vision">Mission & Vision</a>
+                        <a href="about.html#history">The History of IME</a>
+                        <a href="leadership.html">Our Leadership</a>
+                        <a href="leadership.html#board-of-directors"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
+                        <a href="leadership.html#advisory-council"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
+                    </div>
+                </div>
+
+                <!-- Programs dropdown -->
+                <div class="nav-dropdown">
+                    <a href="index.html#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ai4african-health.html">AI4African Health Initiative</a>
+                        <a href="medical-training-excellence.html">Medical Training Excellence</a>
+                        <a href="global-health-outreach.html">Global Health Outreach</a>
+                        <a href="collaborative-research.html">Collaborative Research</a>
+                    </div>
+                </div>
+                <a href="past-projects.html">Projects</a>
+                <a href="partners.html">Partnerships</a>
+
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#" class="active">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+
+                <a href="contact.html">Contact</a>
+                <a href="#XUCGBZUB" style="display: none"></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+            <a href="index.html">Home</a>
+            <div class="mobile-nav-dropdown">
+                <a href="about.html">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html#mission-vision"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
+                    <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
+                        of IME</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="leadership.html#board-of-directors"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
+                    <a href="leadership.html#advisory-council"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
+                </div>
+            </div>
+            <div class="mobile-nav-dropdown">
+                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                    <a href="global-health-outreach.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global Health Outreach</a>
+                    <a href="collaborative-research.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+                </div>
+            </div>
+            <a href="past-projects.html">Projects</a>
+            <a href="partners.html">Partnerships</a>
+
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#" class="active">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+
+            <a href="contact.html">Contact</a>
+            <a href="#XUCGBZUB" style="display: none"></a>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════
+     HERO BANNER
+    ════════════════════════════════════════ -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Blog & Resources</h1>
+            <nav class="projects-breadcrumb" aria-label="Breadcrumb" style="justify-content: center;">
+                <a href="index.html">Home</a>
+                <span><i data-lucide="chevron-right"></i></span>
+                <a href="blog.html" style="color:#fff;">Blog</a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     BLOG LIST SECTION
+    ════════════════════════════════════════ -->
+    <main class="blog-section bg-light">
+        <div class="container">
+
+            <!-- Cards Grid -->
+            <div class="blog-grid" id="blogGrid">
+
+                <!-- Post 10 -->
+                <article class="blog-card" data-page="1">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/road.jpg" alt="Road to 2027">
+                        <span class="blog-card-tag">Road to 2027</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> July 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">What's Next: The Road to 2027</h4>
+                        <p class="blog-card-excerpt">From medical missions to a global collaborative network, explore
+                            IME's next chapter and the key questions we are asking as we head toward the 2027
+                            AI4AfricanHealth Conference.</p>
+                        <a href="blog-road-to-2027.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 9 -->
+                <article class="blog-card" data-page="1">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/trust.jpg" alt="Digital Trust">
+                        <span class="blog-card-tag">Standards</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> June 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">Building Trust in Digital Health</h4>
+                        <p class="blog-card-excerpt">Trust is not a product feature; it is the foundation of healthcare
+                            innovation. Learn how IME relies on international standards and compliance to make digital
+                            health safe.</p>
+                        <a href="blog-trust-digital-health.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 8 -->
+                <article class="blog-card" data-page="1">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/The Bridge.jpg" alt="Diaspora Bridge">
+                        <span class="blog-card-tag">Exchanges</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> May 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">The Bridge: Connecting African and Diaspora Physicians</h4>
+                        <p class="blog-card-excerpt">Since 1997, IME has connected African physicians with diaspora
+                            colleagues in the U.S. Explore how our exchange model drives mutual learning and local
+                            capacity building.</p>
+                        <a href="blog-physician-bridge.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 7 -->
+                <article class="blog-card" data-page="1">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/AI Africa.jpg" alt="AI Context">
+                        <span class="blog-card-tag">Initiatives</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> April 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">AI and African Health: Why Context Matters</h4>
+                        <p class="blog-card-excerpt">AI systems imported from the West often fail in African clinical
+                            settings. Discover why context-aware AI, trained on local datasets and clinical realities,
+                            is essential.</p>
+                        <a href="blog-context-matters.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="blog-card" data-page="1">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/people.jpg" alt="Convening Power">
+                        <span class="blog-card-tag">Insights</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> March 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">The Convening Power of IME: Why Bringing People Together Is the Work
+                        </h4>
+                        <p class="blog-card-excerpt">The most valuable work often happens in the spaces between
+                            institutions. Learn how IME acts as a convener to foster synergistic cross-border
+                            collaborations.</p>
+                        <a href="blog-convening-power.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="blog-card" data-page="1">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/data.jpg" alt="Data Sovereignty">
+                        <span class="blog-card-tag">Sovereignty</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> February 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">Health Data Belongs to Communities</h4>
+                        <p class="blog-card-excerpt">Data sovereignty is a critical test of global health equity. Read
+                            IME's position on why health data generated in African countries must stay under African
+                            control.</p>
+                        <a href="blog-data-sovereignty.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="blog-card" data-page="2">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/health.jpg" alt="Digital Health Implementation">
+                        <span class="blog-card-tag">Implementation</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> January 2026</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">Learning on the Ground: What Digital Health Implementation Teaches
+                            You</h4>
+                        <p class="blog-card-excerpt">There is a particular kind of education that only comes from doing
+                            the work. Discover three key lessons IME has accumulated over years of digital health
+                            implementation in SADC countries.</p>
+                        <a href="blog-learning-ground.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-card" data-page="2">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/Home/Collaborative Research.jpg" alt="Collaboration Network">
+                        <span class="blog-card-tag">Partnerships</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> November 2025</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">The IME Network: Who We Are and Who We Connect With</h4>
+                        <p class="blog-card-excerpt">IME is a focused team with an extensive network of leading
+                            academic, technological, and professional partners spanning continents to shape the future
+                            of African healthcare.</p>
+                        <a href="blog-ime-network.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-card" data-page="2">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/Home/welcome section.jpg" alt="IME Global Health Room">
+                        <span class="blog-card-tag">Advocacy</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> October 2025</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">IME at the Table: Why Presence Matters in Global Health</h4>
+                        <p class="blog-card-excerpt">In global health, relationships are not a supplement to the work.
+                            They are the work. Explore why IME makes it a priority to be present and engage in key
+                            global health dialogues.</p>
+                        <a href="blog-presence-global-health.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 1 -->
+                <article class="blog-card" data-page="2">
+                    <div class="blog-card-img-wrap">
+                        <img src="image/blog/IME web.jpg" alt="Website Refresh">
+                        <span class="blog-card-tag">Insights</span>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span><i data-lucide="calendar"></i> September 2025</span>
+                            <span><i data-lucide="user"></i> IME Editorial</span>
+                        </div>
+                        <h4 class="blog-card-title">Our Digital Home Gets a Refresh</h4>
+                        <p class="blog-card-excerpt">When an organization has been doing the work for nearly three
+                            decades, its digital presence should reflect that depth. Learn about our newly redesigned
+                            website and what lies ahead for IME.</p>
+                        <a href="blog-home-refresh.html" class="blog-card-link">Read Story <i
+                                data-lucide="chevron-right"></i></a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Pagination Grid -->
+            <div class="pagination-container">
+                <button class="pagination-btn wide disabled" id="prevBtn"><i data-lucide="chevron-left"></i>
+                    Prev</button>
+                <button class="pagination-btn active" data-btn-page="1">1</button>
+                <button class="pagination-btn" data-btn-page="2">2</button>
+                <button class="pagination-btn wide" id="nextBtn">Next <i data-lucide="chevron-right"></i></button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ═══════════════════════════════════════
+     SUPPORT OUR MISSION
+    ════════════════════════════════════════ -->
+    <!-- Support Mission Split -->
+    <section class="about-support-split">
+        <div class="about-support-img"></div>
+        <div class="about-support-content">
+            <h2>Support Our Mission</h2>
+            <p>Your donation helps us expand healthcare access and enhance medical training across underserved
+                communities.</p>
+            <a href="#XURMSUVU" style="display: none"></a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+     FOOTER
+    ════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <img src="image/Home/footer logo.png" alt="IME Logo">
+                </a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="past-projects.html">Projects</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                    International Medical Exchange, Inc.<br>
+                    P.O. Box 4234<br>
+                    Silver Spring, MD 20914<br>
+                    USA
+                </p>
+                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="tel:+13016082224">+1 (301) 608-2224</a>
+                </p>
+                <p style="font-size: 0.9rem;"><a href="mailto:info@ime-inc.org">info@ime-inc.org</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Our Programs</h4>
+                <ul>
+                    <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
+                    <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
+                    <li><a href="global-health-outreach.html">Global Health Outreach</a></li>
+                    <li><a href="collaborative-research.html">Collaborative Research</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Subscribe</h4>
+                <p>Subscribe to our Newsletter</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 International Medical Exchange, Inc. All rights reserved. | Nonprofit Organization
+                Est. 1997</p>
+            <p style="font-size: 0.7rem; color: rgba(255, 255, 255, 0.4); max-width: 800px;">This website uses cookies
+                to enhance your browsing experience and analyze website traffic. We use essential cookies for site
+                functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
+                preferences. You can manage cookie settings through your browser. For more information, see our <a
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+    </footer>
+
+    <!-- Lucide icons and basic pagination scripts -->
+    <script>
+        lucide.createIcons();
+
+        // Navbar scroll shadow
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Nav toggle
+        const toggleBtn = document.querySelector('.mobile-toggle');
+        const mobileNav = document.querySelector('.mobile-nav');
+        if (toggleBtn && mobileNav) {
+            toggleBtn.addEventListener('click', () => {
+                mobileNav.classList.toggle('active');
+            });
+        }
+
+        // Pagination script (client-side)
+        let currentPage = 1;
+        const totalPages = 2;
+        const blogCards = document.querySelectorAll('.blog-card');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const pageButtons = document.querySelectorAll('[data-btn-page]');
+
+        function showPage(page) {
+            currentPage = page;
+
+            // Show / Hide blog cards with fade animation
+            blogCards.forEach(card => {
+                const cardPage = parseInt(card.getAttribute('data-page'));
+                if (cardPage === page) {
+                    card.style.display = 'flex';
+                    // Trigger fade in animation
+                    card.style.opacity = '0';
+                    setTimeout(() => {
+                        card.style.transition = 'opacity 0.4s ease';
+                        card.style.opacity = '1';
+                    }, 50);
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Update active state on pagination buttons
+            pageButtons.forEach(btn => {
+                const btnPage = parseInt(btn.getAttribute('data-btn-page'));
+                if (btnPage === page) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            // Disable / Enable Prev & Next buttons
+            if (currentPage === 1) {
+                prevBtn.classList.add('disabled');
+            } else {
+                prevBtn.classList.remove('disabled');
+            }
+
+            if (currentPage === totalPages) {
+                nextBtn.classList.add('disabled');
+            } else {
+                nextBtn.classList.remove('disabled');
+            }
+
+            // Scroll to blog grid section top smoothly
+            window.scrollTo({
+                top: document.getElementById('blogGrid').offsetTop - 140,
+                behavior: 'smooth'
+            });
+        }
+
+        // Add event listeners to page numbers
+        pageButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const targetPage = parseInt(btn.getAttribute('data-btn-page'));
+                showPage(targetPage);
+            });
+        });
+
+        // Add event listeners to Prev & Next buttons
+        prevBtn.addEventListener('click', () => {
+            if (currentPage > 1) {
+                showPage(currentPage - 1);
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentPage < totalPages) {
+                showPage(currentPage + 1);
+            }
+        });
+
+        // Initialize the first page on load
+        showPage(1);
+    </script>
+</body>
+
+</html>

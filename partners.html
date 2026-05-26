@@ -19,10 +19,24 @@
     <link rel="stylesheet" href="partners.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
 </head>
 
 <body>
-    <!-- Navigation -->
+        <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
@@ -59,10 +73,17 @@
                 </div>
                 <a href="past-projects.html">Projects</a>
                 <a href="partners.html" class="active">Partnerships</a>
-                <a href="index.html#resources">Resources</a>
+                
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+                
                 <a href="contact.html">Contact</a>
-                <a href="donate.html" class="btn btn-donate" style="color:#ffffff">Donate Now! <span
-                        class="circle-icon"><i data-lucide="chevron-right"></i></span></a>
+                <a href="#XUCGBZUB" style="display: none"></a>
             </div>
             <button class="mobile-toggle" aria-label="Toggle menu">
                 <i data-lucide="menu"></i>
@@ -104,10 +125,17 @@
             </div>
             <a href="past-projects.html">Projects</a>
             <a href="partners.html" class="active">Partnerships</a>
-            <a href="index.html#resources">Resources</a>
+            
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+            
             <a href="contact.html">Contact</a>
-            <a href="donate.html" class="btn btn-donate w-full">Donate Now! <span class="circle-icon"><i
-                        data-lucide="chevron-right"></i></span></a>
+            <a href="#XUCGBZUB" style="display: none"></a>
         </div>
     </nav>
 
@@ -140,8 +168,8 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Lusaka, Zambia</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://lamu.edu.zm/" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                     <!-- Partner 2 -->
@@ -157,8 +185,9 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Baltimore, Maryland</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.morgan.edu" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website
+                                <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                     <!-- Partner 3 -->
@@ -175,8 +204,9 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Washington, DC</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.thecobbinstitute.org" target="_blank"
+                                class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                 </div>
@@ -198,8 +228,8 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Washington, DC</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.nhit.org" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                     <!-- Partner 5 -->
@@ -215,8 +245,8 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Johannesburg, Gauteng, South Africa</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.sahia.org.za" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                     <!-- Partner 6 -->
@@ -232,8 +262,8 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Bujumbura, Burundi</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.helina.africa" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                     <!-- Partner 7 -->
@@ -249,8 +279,8 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Johannesburg, Gauteng, South Africa</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.aibizhive.com" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                     <!-- Partner 8 -->
@@ -268,8 +298,8 @@
                                 <i data-lucide="map-pin"></i>
                                 <span>Toronto, Canada</span>
                             </div>
-                            <a href="#" class="btn btn-yellow btn-visit">Visit Website <span class="circle-icon-blue"><i
-                                        data-lucide="chevron-right"></i></span></a>
+                            <a href="https://www.cisepo.ca" target="_blank" class="btn btn-yellow btn-visit">Visit
+                                Website <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span></a>
                         </div>
                     </div>
                 </div>
@@ -316,9 +346,9 @@
                 <ul>
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="past-projects.html">Projects</a></li>
-                    <li><a href="index.html#resources">Resources</a></li>
+                    <li><a href="blog.html">Resources</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                    <li><a href="#">Privacy & Policy</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
                 </ul>
             </div>
             <div class="footer-col">
@@ -358,7 +388,7 @@
                 to enhance your browsing experience and analyze website traffic. We use essential cookies for site
                 functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
                 preferences. You can manage cookie settings through your browser. For more information, see our <a
-                    href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
         </div>
     </footer>
 
