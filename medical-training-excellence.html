@@ -65,7 +65,7 @@
 
                 <!-- Programs dropdown -->
                 <div class="nav-dropdown">
-                    <a href="index.html#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <a href="#">Programs <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
                         <a href="ai4african-health.html">AI4African Health Initiative</a>
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
@@ -112,7 +112,7 @@
                 </div>
             </div>
             <div class="mobile-nav-dropdown">
-                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                <a href="#">Programs <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
                     <a href="ai4african-health.html"
@@ -240,32 +240,31 @@
                 <p>Fill out this form to begin exploring how we can work together to advance equitable healthcare
                     solutions.</p>
 
-                <form id="trainingInquiryForm"
-                    onsubmit="event.preventDefault(); alert('Inquiry received! We will contact you soon.');">
+                <form id="trainingInquiryForm">
                     <div class="form-group-row">
                         <div class="form-group">
                             <label for="t-fname">Full Name*</label>
-                            <input type="text" id="t-fname" placeholder="John Doe" required>
+                            <input type="text" id="t-fname" name="name" placeholder="John Doe" required>
                         </div>
                         <div class="form-group">
                             <label for="t-email">Email Address*</label>
-                            <input type="email" id="t-email" placeholder="john@example.com" required>
+                            <input type="email" id="t-email" name="email" placeholder="john@example.com" required>
                         </div>
                     </div>
                     <div class="form-group-row">
                         <div class="form-group">
                             <label for="t-org">Organization/Institution</label>
-                            <input type="text" id="t-org" placeholder="Your organization">
+                            <input type="text" id="t-org" name="organization" placeholder="Your organization">
                         </div>
                         <div class="form-group">
                             <label for="t-phone">Phone Number</label>
-                            <input type="tel" id="t-phone" placeholder="Your phone number">
+                            <input type="tel" id="t-phone" name="phone" placeholder="Your phone number">
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="t-interest">I'm interested in*</label>
-                        <select id="t-interest" required>
+                        <select id="t-interest" name="interest" required>
                             <option value="">Select an option</option>
                             <option value="donation">Donation/Funding</option>
                             <option value="partnership">Strategic Partnership</option>
@@ -277,25 +276,25 @@
                     <div class="checkbox-group">
                         <p>Programs of interest (check all that apply):</p>
                         <div class="checkbox-grid">
-                            <div class="checkbox-item"><input type="checkbox" id="p1"> <label for="p1">AI4African Health
+                            <div class="checkbox-item"><input type="checkbox" id="p1" name="programs[]" value="AI4African Health Initiative"> <label for="p1">AI4African Health
                                     Initiative</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p2"> <label for="p2">Medical Training
+                            <div class="checkbox-item"><input type="checkbox" id="p2" name="programs[]" value="Medical Training Excellence"> <label for="p2">Medical Training
                                     Excellence</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p3"> <label for="p3">Global
+                            <div class="checkbox-item"><input type="checkbox" id="p3" name="programs[]" value="Global Outreach"> <label for="p3">Global
                                     Outreach</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p4"> <label for="p4">Collaborative
+                            <div class="checkbox-item"><input type="checkbox" id="p4" name="programs[]" value="Collaborative Research"> <label for="p4">Collaborative
                                     Research</label></div>
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="t-message">Tell us more about your interest*</label>
-                        <textarea id="t-message" rows="4" placeholder="How can we help you?" required></textarea>
+                        <textarea id="t-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
                     </div>
 
                     <div class="form-group">
                         <label for="t-time">Preferred Time for Engagement</label>
-                        <select id="t-time">
+                        <select id="t-time" name="engagement_time">
                             <option value="">Select a time</option>
                             <option value="immediate">Immediate (within 1 month)</option>
                             <option value="quarter">This Quarter (1-3 months)</option>
@@ -339,9 +338,6 @@
                     <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
             <div class="footer-col">

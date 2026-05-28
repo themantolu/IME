@@ -65,7 +65,7 @@
 
                 <!-- Programs dropdown -->
                 <div class="nav-dropdown">
-                    <a href="index.html#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <a href="#">Programs <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
                         <a href="ai4african-health.html">AI4African Health Initiative</a>
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
@@ -112,7 +112,7 @@
                 </div>
             </div>
             <div class="mobile-nav-dropdown">
-                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                <a href="#">Programs <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
                     <a href="ai4african-health.html"
@@ -258,32 +258,31 @@
                 <p>Fill out the form below to learn more about how we can work together to advance equitable healthcare
                     AI.</p>
 
-                <form id="aiInquiryForm"
-                    onsubmit="event.preventDefault(); alert('Inquiry received! We will contact you soon.');">
+                <form id="aiInquiryForm">
                     <div class="form-group-row">
                         <div class="form-group">
                             <label for="ai-fname">Full Name*</label>
-                            <input type="text" id="ai-fname" placeholder="John Doe" required>
+                            <input type="text" id="ai-fname" name="name" placeholder="John Doe" required>
                         </div>
                         <div class="form-group">
                             <label for="ai-email">Email Address*</label>
-                            <input type="email" id="ai-email" placeholder="john@example.com" required>
+                            <input type="email" id="ai-email" name="email" placeholder="john@example.com" required>
                         </div>
                     </div>
                     <div class="form-group-row">
                         <div class="form-group">
                             <label for="ai-org">Organization/Company</label>
-                            <input type="text" id="ai-org" placeholder="Your organization">
+                            <input type="text" id="ai-org" name="organization" placeholder="Your organization">
                         </div>
                         <div class="form-group">
                             <label for="ai-title">Professional Title</label>
-                            <input type="text" id="ai-title" placeholder="e.g., Doctor, Developer">
+                            <input type="text" id="ai-title" name="title" placeholder="e.g., Doctor, Developer">
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="ai-interest">I'm interested in*</label>
-                        <select id="ai-interest" required>
+                        <select id="ai-interest" name="interest" required>
                             <option value="">Select an option</option>
                             <option value="donation">Donation/Funding</option>
                             <option value="partnership">Organizational Partnership</option>
@@ -298,25 +297,25 @@
                     <div class="checkbox-group">
                         <p>Programs of interest (check all that apply):</p>
                         <div class="checkbox-grid">
-                            <div class="checkbox-item"><input type="checkbox" id="p1"> <label for="p1">Multilingual
+                            <div class="checkbox-item"><input type="checkbox" id="p1" name="programs[]" value="Multilingual Health AI"> <label for="p1">Multilingual
                                     Health AI</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p2"> <label for="p2">Maternal Tracking
+                            <div class="checkbox-item"><input type="checkbox" id="p2" name="programs[]" value="Maternal Tracking System"> <label for="p2">Maternal Tracking
                                     System</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p3"> <label for="p3">AI Health
+                            <div class="checkbox-item"><input type="checkbox" id="p3" name="programs[]" value="AI Health Dashboard"> <label for="p3">AI Health
                                     Dashboard</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p4"> <label for="p4">Stakeholder
+                            <div class="checkbox-item"><input type="checkbox" id="p4" name="programs[]" value="Stakeholder Conference"> <label for="p4">Stakeholder
                                     Conference</label></div>
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="ai-message">Tell us more about your interest*</label>
-                        <textarea id="ai-message" rows="4" placeholder="How can we help you?" required></textarea>
+                        <textarea id="ai-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
                     </div>
 
                     <div class="form-group">
                         <label for="ai-time">Best time to reach you</label>
-                        <select id="ai-time">
+                        <select id="ai-time" name="engagement_time">
                             <option value="immediate">Immediate (within 1 month)</option>
                             <option value="quarter">This Quarter (1-3 months)</option>
                             <option value="year">This Year (3-12 months)</option>
@@ -359,9 +358,6 @@
                     <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
             <div class="footer-col">

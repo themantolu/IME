@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="style.css">
     <!-- Page specific styles -->
     <link rel="stylesheet" href="global-health-outreach.css">
+    <link rel="stylesheet" href="ai4african-health.css">
     <link rel="stylesheet" href="contact.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -38,7 +39,7 @@
 </head>
 
 <body>
-        <!-- Navigation -->
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
@@ -65,7 +66,7 @@
 
                 <!-- Programs dropdown -->
                 <div class="nav-dropdown">
-                    <a href="index.html#programs">Programs <i data-lucide="chevron-down"></i></a>
+                    <a href="#">Programs <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
                         <a href="ai4african-health.html">AI4African Health Initiative</a>
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
@@ -75,7 +76,7 @@
                 </div>
                 <a href="past-projects.html">Projects</a>
                 <a href="partners.html">Partnerships</a>
-                
+
                 <!-- Resources dropdown -->
                 <div class="nav-dropdown">
                     <a href="#">Resources <i data-lucide="chevron-down"></i></a>
@@ -83,7 +84,7 @@
                         <a href="blog.html">Blog</a>
                     </div>
                 </div>
-                
+
                 <a href="contact.html">Contact</a>
                 <a href="#XUCGBZUB" style="display: none"></a>
             </div>
@@ -112,7 +113,7 @@
                 </div>
             </div>
             <div class="mobile-nav-dropdown">
-                <a href="index.html#programs">Programs <i data-lucide="chevron-down"
+                <a href="#">Programs <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
                     <a href="ai4african-health.html"
@@ -127,7 +128,7 @@
             </div>
             <a href="past-projects.html">Projects</a>
             <a href="partners.html">Partnerships</a>
-            
+
             <!-- Resources dropdown -->
             <div class="nav-dropdown">
                 <a href="#">Resources <i data-lucide="chevron-down"></i></a>
@@ -135,7 +136,7 @@
                     <a href="blog.html">Blog</a>
                 </div>
             </div>
-            
+
             <a href="contact.html">Contact</a>
             <a href="#XUCGBZUB" style="display: none"></a>
         </div>
@@ -213,115 +214,117 @@
         </div>
     </section>
 
-    <!-- CTA & Form Section -->
-    <section class="outreach-cta-form">
-        <div class="container">
-            <div class="cta-form-grid">
-                <div class="cta-info">
-                    <h2>Ready to Transform Healthcare Together?</h2>
-                    <p>These programs represent our vision for equitable, culturally-sensitive healthcare advancement.
-                        Your partnership, expertise, or support could be the catalyst that turns these concepts into
-                        life-changing realities. Whether you're interested in donating, partnering, volunteering, or
-                        collaborating, we want to hear from you.</p>
+    <!-- Inquiry Section -->
+    <section class="inquiry-section">
+        <div class="container inquiry-grid">
+            <div class="inquiry-info">
+                <h2>Ready to Transform Healthcare Together?</h2>
+                <p>Join a community of innovators, healthcare professionals, and funding partners dedicated to bringing
+                    AI-driven health equity to Africa. Whether you are a donor, researcher, or ICT professional, there
+                    is a place for you in this revolution.</p>
 
-                    <div class="cta-btns">
-                        <a href="#" class="cta-btn">
-                            <div class="cta-btn-icon"><i data-lucide="heart"></i></div>
-                            Become a Donor
-                        </a>
-                        <a href="#" class="cta-btn">
-                            <div class="cta-btn-icon"><i data-lucide="lightbulb"></i></div>
-                            Share Ideas
-                        </a>
-                        <a href="#" class="cta-btn">
-                            <div class="cta-btn-icon"><i data-lucide="user-plus"></i></div>
-                            Join Our Team
-                        </a>
-                        <a href="#" class="cta-btn">
-                            <div class="cta-btn-icon"><i data-lucide="handshake"></i></div>
-                            Partner with Us
-                        </a>
+                <div class="cta-links">
+                    <a class="cta-link-btn">
+                        <div class="icon-box-sm"><i data-lucide="heart"></i></div>
+                        Become a Donor
+                    </a>
+                    <a class="cta-link-btn">
+                        <div class="icon-box-sm"><i data-lucide="lightbulb"></i></div>
+                        Share Ideas
+                    </a>
+                    <a class="cta-link-btn">
+                        <div class="icon-box-sm"><i data-lucide="users"></i></div>
+                        Join Our Team
+                    </a>
+                    <a class="cta-link-btn">
+                        <div class="icon-box-sm"><i data-lucide="handshake"></i></div>
+                        Partner with Us
+                    </a>
+                </div>
+            </div>
+
+            <div class="inquiry-form-card">
+                <h3>Let's Start the Conversation</h3>
+                <p>Fill out the form below to learn more about how we can work together to advance equitable healthcare
+                    AI.</p>
+
+                <form id="aiInquiryForm">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="ai-fname">Full Name*</label>
+                            <input type="text" id="ai-fname" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="ai-email">Email Address*</label>
+                            <input type="email" id="ai-email" name="email" placeholder="john@example.com" required>
+                        </div>
                     </div>
-                </div>
-
-                <div class="form-card">
-                    <h3>Let's Start the Conversation</h3>
-                    <p>Fill out this form to begin exploring how we can work together to advance equitable healthcare
-                        solutions.</p>
-
-                    <form id="outreachForm" onsubmit="event.preventDefault(); alert('Message sent!');">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label>Full Name*</label>
-                                <input type="text" placeholder="Your name" required>
-                            </div>
-                            <div class="form-group">
-                                <label>Email Address*</label>
-                                <input type="email" placeholder="Email" required>
-                            </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="ai-org">Organization/Company</label>
+                            <input type="text" id="ai-org" name="organization" placeholder="Your organization">
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label>Organization/Institution</label>
-                                <input type="text" placeholder="Your name">
-                            </div>
-                            <div class="form-group">
-                                <label>Phone Number</label>
-                                <input type="tel" placeholder="Email">
-                            </div>
+                        <div class="form-group">
+                            <label for="ai-title">Professional Title</label>
+                            <input type="text" id="ai-title" name="title" placeholder="e.g., Doctor, Developer">
                         </div>
+                    </div>
 
-                        <div class="form-group" style="margin-bottom: 1.5rem;">
-                            <label>I'm Interested in</label>
-                            <select>
-                                <option>Select an option</option>
-                                <option>Partnership</option>
-                                <option>Donation</option>
-                                <option>Volunteering</option>
-                            </select>
+                    <div class="form-group">
+                        <label for="ai-interest">I'm interested in*</label>
+                        <select id="ai-interest" name="interest" required>
+                            <option value="">Select an option</option>
+                            <option value="donation">Donation/Funding</option>
+                            <option value="partnership">Organizational Partnership</option>
+                            <option value="research">Volunteer/Advisory Role</option>
+                            <option value="technical">Research Collaboration</option>
+                            <option value="Training">Training Program Development</option>
+                            <option value="AI4African">AI4African Initiative</option>
+                            <option value="other">Other Collaboration</option>
+                        </select>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <p>Programs of interest (check all that apply):</p>
+                        <div class="checkbox-grid">
+                            <div class="checkbox-item"><input type="checkbox" id="p1" name="programs[]" value="Multilingual Health AI"> <label for="p1">Multilingual
+                                    Health AI</label></div>
+                            <div class="checkbox-item"><input type="checkbox" id="p2" name="programs[]" value="Maternal Tracking System"> <label for="p2">Maternal Tracking
+                                    System</label></div>
+                            <div class="checkbox-item"><input type="checkbox" id="p3" name="programs[]" value="AI Health Dashboard"> <label for="p3">AI Health
+                                    Dashboard</label></div>
+                            <div class="checkbox-item"><input type="checkbox" id="p4" name="programs[]" value="Stakeholder Conference"> <label for="p4">Stakeholder
+                                    Conference</label></div>
                         </div>
+                    </div>
 
-                        <div class="checkbox-group">
-                            <p>Programs of Interest (Select all that apply):</p>
-                            <div class="checkbox-grid">
-                                <div class="checkbox-item"><input type="checkbox" id="ai"> <label for="ai">AI4African
-                                        Health Initiative</label></div>
-                                <div class="checkbox-item"><input type="checkbox" id="med"> <label for="med">Medical
-                                        Training Excellence</label></div>
-                                <div class="checkbox-item"><input type="checkbox" id="out"> <label for="out">Global
-                                        Health Outreach</label></div>
-                                <div class="checkbox-item"><input type="checkbox" id="res"> <label
-                                        for="res">Collaborative Research</label></div>
-                            </div>
-                        </div>
+                    <div class="form-group">
+                        <label for="ai-message">Tell us more about your interest*</label>
+                        <textarea id="ai-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+                    </div>
 
-                        <div class="form-group" style="margin-bottom: 1.5rem;">
-                            <label>Tell Us More About Your Interest*</label>
-                            <textarea rows="4" placeholder="Write your ideas, questions..." required></textarea>
-                        </div>
+                    <div class="form-group">
+                        <label for="ai-time">Best time to reach you</label>
+                        <select id="ai-time" name="engagement_time">
+                            <option value="immediate">Immediate (within 1 month)</option>
+                            <option value="quarter">This Quarter (1-3 months)</option>
+                            <option value="year">This Year (3-12 months)</option>
+                            <option value="long-term">Long-term Planning (1+ years)</option>
+                        </select>
+                    </div>
 
-                        <div class="form-group" style="margin-bottom: 2rem;">
-                            <label>Preferred Time for Engagement</label>
-                            <select>
-                                <option>Select Time</option>
-                                <option>Morning</option>
-                                <option>Afternoon</option>
-                                <option>Evening</option>
-                            </select>
-                        </div>
-
-                        <button type="submit" class="btn btn-yellow" style="width: max-content; padding: 0.8rem 2rem;">
-                            Submit <span class="circle-icon-blue" style="margin-left: 0.5rem;"><i
-                                    data-lucide="chevron-right"></i></span>
-                        </button>
-                    </form>
-                </div>
+                    <button type="submit" class="btn btn-yellow submit-btn">
+                        Submit
+                        <span class="circle-icon-blue"><i data-lucide="chevron-right"></i></span>
+                    </button>
+                </form>
             </div>
         </div>
     </section>
 
+
     <!-- Support Section -->
-        <!-- Support Mission Section -->
+    <!-- Support Mission Section -->
     <section class="support-cta-split">
         <div class="cta-image-container">
             <img src="image/contact/Support Our Mission.jpg" alt="Support Our Mission">
@@ -347,9 +350,6 @@
                     <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
             <div class="footer-col">

@@ -121,60 +121,60 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Form Submission Handler
-    const contactForm = document.getElementById('contactForm');
-    const formResponse = document.getElementById('formResponse');
-
-    if (contactForm) {
-        contactForm.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            
-            const formData = new FormData(contactForm);
-            
-            try {
-                // Change submit button text
-                const submitBtn = contactForm.querySelector('button[type="submit"]');
-                const originalText = submitBtn.textContent;
-                submitBtn.textContent = 'Sending...';
-                submitBtn.disabled = true;
-
-                // Send POST request to PHP script
-                const response = await fetch('contact.php', {
-                    method: 'POST',
-                    body: formData
-                });
-
-                const data = await response.json();
-
-                if (data.success) {
-                    // Show success message
-                    formResponse.textContent = data.message || 'Message sent successfully!';
-                    formResponse.style.color = '#10b981'; // Green
-                    contactForm.reset();
-                } else {
-                    // Show error message
-                    formResponse.textContent = data.message || 'An error occurred. Please try again.';
-                    formResponse.style.color = '#ef4444'; // Red
-                }
-
-                // Restore button
-                submitBtn.textContent = originalText;
-                submitBtn.disabled = false;
-
-                // Clear message after 5 seconds
-                setTimeout(() => {
-                    formResponse.textContent = '';
-                }, 5000);
-
-            } catch (error) {
-                console.error('Error submitting form:', error);
-                formResponse.textContent = 'Network error. Please try again later.';
-                formResponse.style.color = '#ef4444'; // Red
+    const formsToHandle = ['contactForm', 'trainingInquiryForm', 'aiInquiryForm'];
+    
+    formsToHandle.forEach(formId => {
+        const form = document.getElementById(formId);
+        if (form) {
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
                 
-                // Restore button
-                const submitBtn = contactForm.querySelector('button[type="submit"]');
-                submitBtn.textContent = 'Send Message';
-                submitBtn.disabled = false;
-            }
-        });
-    }
+                const formData = new FormData(form);
+                
+                const submitBtn = form.querySelector('button[type="submit"]') || form.querySelector('.submit-btn');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = 'Sending...';
+                submitBtn.disabled = true;
+                
+                let responseDiv = form.querySelector('.form-response') || document.getElementById('formResponse');
+                if (!responseDiv) {
+                    responseDiv = document.createElement('div');
+                    responseDiv.className = 'form-response';
+                    responseDiv.style.marginTop = '1rem';
+                    responseDiv.style.fontWeight = '600';
+                    responseDiv.style.fontSize = '0.95rem';
+                    form.appendChild(responseDiv);
+                }
+                
+                try {
+                    const response = await fetch('contact.php', {
+                        method: 'POST',
+                        body: formData
+                    });
+                    
+                    const data = await response.json();
+                    
+                    if (data.success) {
+                        responseDiv.textContent = data.message || 'Message sent successfully!';
+                        responseDiv.style.color = '#10b981'; // Green
+                        form.reset();
+                    } else {
+                        responseDiv.textContent = data.message || 'An error occurred. Please try again.';
+                        responseDiv.style.color = '#ef4444'; // Red
+                    }
+                } catch (error) {
+                    console.error('Error submitting form:', error);
+                    responseDiv.textContent = 'Network error. Please try again later.';
+                    responseDiv.style.color = '#ef4444'; // Red
+                } finally {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    
+                    setTimeout(() => {
+                        responseDiv.textContent = '';
+                    }, 5000);
+                }
+            });
+        }
+    });
 });
