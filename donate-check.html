@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate by Check - International Medical Exchange</title>
+    <meta name="description"
+        content="Support IME by mailing a check. Every gift makes a difference in expanding healthcare access and enhancing medical training.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Global styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* --- Page Layout Styles --- */
+        .donate-check-section {
+            padding: 8rem 0 6rem;
+            background-color: #f8fafc;
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .donate-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            max-width: 1100px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        @media (min-width: 992px) {
+            .donate-grid {
+                display: grid;
+                grid-template-columns: 1.25fr 0.75fr;
+                gap: 4.5rem;
+                align-items: start;
+            }
+        }
+
+        /* --- Left Column Card --- */
+        .check-donate-card {
+            background: #ffffff;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .check-donate-card .card-header {
+            background-color: var(--primary-navy);
+            padding: 2.25rem 2.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1.75rem;
+            color: #ffffff;
+        }
+
+        .header-icon-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background-color: var(--primary-yellow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .header-icon-circle i {
+            width: 28px;
+            height: 28px;
+            color: var(--primary-navy);
+        }
+
+        .header-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin: 0;
+            letter-spacing: 0.02em;
+        }
+
+        .header-text p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            color: var(--primary-yellow);
+            margin: 0.25rem 0 0;
+            font-weight: 600;
+        }
+
+        .check-donate-card .card-body {
+            padding: 3rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2.25rem;
+        }
+
+        .info-row {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background-color: var(--primary-navy-light);
+            color: var(--primary-yellow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(25, 84, 172, 0.03);
+        }
+
+        .info-icon i {
+            width: 20px;
+            height: 20px;
+        }
+
+        .info-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .info-label {
+            font-size: 0.88rem;
+            color: #64748b;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .info-value {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.25rem;
+            color: var(--primary-navy);
+            font-weight: 700;
+        }
+
+        .info-value.address-value {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.05rem;
+            line-height: 1.65;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .info-value.note-instruction {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.02rem;
+            line-height: 1.65;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .note-bullets {
+            list-style-type: none;
+            padding: 0;
+            margin: 0.75rem 0 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .note-bullets li {
+            font-size: 0.95rem;
+            color: var(--primary-navy);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .note-bullets li::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--primary-yellow);
+            flex-shrink: 0;
+        }
+
+        .question-box {
+            padding: 1.25rem 1.75rem;
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            background-color: var(--primary-navy-light);
+            margin-top: 1rem;
+            border: 1px solid rgba(25, 84, 172, 0.05);
+        }
+
+        .q-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-navy);
+            border: 1px solid rgba(25, 84, 172, 0.08);
+            flex-shrink: 0;
+        }
+
+        .q-icon i {
+            width: 20px;
+            height: 20px;
+        }
+
+        .q-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .q-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .q-text p {
+            font-size: 0.88rem;
+            color: var(--text-dark);
+            margin: 0;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        .q-text p a {
+            color: var(--primary-navy);
+            font-weight: 700;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .q-text p a:hover {
+            color: var(--primary-cyan);
+            text-decoration: underline;
+        }
+
+        /* --- Right Column Benefits --- */
+        .donate-benefits-wrap {
+            padding: 1rem 0.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        @media (min-width: 992px) {
+            .donate-benefits-wrap {
+                align-items: flex-start;
+                text-align: left;
+                padding: 2.25rem 0;
+            }
+        }
+
+        .benefits-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .benefits-header {
+                flex-direction: row;
+                gap: 1.25rem;
+            }
+        }
+
+        .shield-circle {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: #fffbeb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1.5px solid var(--primary-yellow);
+            flex-shrink: 0;
+        }
+
+        .shield-circle i {
+            width: 24px;
+            height: 24px;
+            color: var(--primary-yellow);
+        }
+
+        .benefits-header h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.05rem;
+            color: var(--primary-navy);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin: 0;
+            line-height: 1.3;
+        }
+
+        .benefits-divider {
+            width: 100%;
+            height: 1.5px;
+            background: linear-gradient(to right, rgba(255, 193, 7, 0.3) 0%, rgba(255, 193, 7, 0) 100%);
+            margin: 2rem 0;
+        }
+
+        .benefits-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2.25rem;
+            width: 100%;
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .benefit-icon {
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-yellow);
+            flex-shrink: 0;
+        }
+
+        .benefit-icon i {
+            width: 32px;
+            height: 32px;
+        }
+
+        .benefit-text h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.05rem;
+            color: var(--primary-navy);
+            font-weight: 700;
+            margin: 0 0 0.35rem 0;
+        }
+
+        .benefit-text p {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin: 0;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        /* --- Footer Alignment Fixes --- */
+        @media (max-width: 767px) {
+            .donate-check-section {
+                padding: 6rem 0 4rem;
+            }
+
+            .check-donate-card .card-header {
+                padding: 1.5rem;
+                gap: 1.25rem;
+            }
+
+            .header-icon-circle {
+                width: 52px;
+                height: 52px;
+            }
+
+            .header-text h2 {
+                font-size: 1.25rem;
+            }
+
+            .check-donate-card .card-body {
+                padding: 1.75rem 1.5rem;
+                gap: 1.75rem;
+            }
+
+            .info-row {
+                gap: 1rem;
+            }
+
+            .info-value {
+                font-size: 1.1rem;
+            }
+
+            .info-value.address-value,
+            .info-value.note-instruction {
+                font-size: 0.95rem;
+            }
+
+            .question-box {
+                padding: 1rem;
+                gap: 1rem;
+            }
+        }
+    </style>
+    <!-- Fundraise Up: the new standard for online giving -->
+    <script>(function (w, d, s, n, a) {
+            if (!w[n]) {
+                var l = 'call,catch,on,once,set,then,track,openCheckout'
+                    .split(','), i, o = function (n) {
+                        return 'function' == typeof n ? o.l.push([arguments]) && o
+                            : function () { return o.l.push([n, arguments]) && o }
+                    }, t = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s); j.async = !0; j.src = 'https://cdn.fundraiseup.com/widget/' + a + '';
+                t.parentNode.insertBefore(j, t); o.s = Date.now(); o.v = 5; o.h = w.location.href; o.l = [];
+                for (i = 0; i < 8; i++)o[l[i]] = o(l[i]); w[n] = o
+            }
+        })(window, document, 'script', 'FundraiseUp', 'AJFEFJXK');</script>
+    <!-- End Fundraise Up -->
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="image/Home/IME_logo_web_header.png" alt="IME Logo" class="logo-img"
+                    onerror="this.style.display='none'">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+
+                <!-- About dropdown -->
+                <div class="nav-dropdown">
+                    <a href="about.html">About <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="about.html">About Us</a>
+                        <a href="about.html#mission-vision">Mission & Vision</a>
+                        <a href="about.html#history">The History of IME</a>
+                        <a href="leadership.html">Our Leadership</a>
+                        <a href="leadership.html#board-of-directors"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
+                        <a href="leadership.html#advisory-council"
+                            style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
+                    </div>
+                </div>
+
+                <!-- Programs dropdown -->
+                <div class="nav-dropdown">
+                    <a href="programs.html">Programs <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="ai4african-health.html">AI4African Health Initiative</a>
+                        <a href="medical-training-excellence.html">Medical Training Excellence</a>
+                        <a href="global-health-outreach.html">Global Health Outreach</a>
+                        <a href="collaborative-research.html">Collaborative Research</a>
+                    </div>
+                </div>
+                <a href="past-projects.html">Projects</a>
+                <a href="partners.html">Partnerships</a>
+
+                <!-- Resources dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="blog.html">Blog</a>
+                    </div>
+                </div>
+
+                <a href="contact.html">Contact</a>
+                <a href="#XUCGBZUB" style="display: none"></a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav">
+            <a href="index.html">Home</a>
+            <div class="mobile-nav-dropdown">
+                <a href="about.html">About <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="about.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">About Us</a>
+                    <a href="about.html#mission-vision"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Mission & Vision</a>
+                    <a href="about.html#history" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">The History
+                        of IME</a>
+                    <a href="leadership.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our
+                        Leadership</a>
+                    <a href="leadership.html#board-of-directors"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
+                    <a href="leadership.html#advisory-council"
+                        style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
+                </div>
+            </div>
+            <div class="mobile-nav-dropdown">
+                <a href="programs.html">Programs <i data-lucide="chevron-down"
+                        style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
+                <div class="mobile-dropdown-content">
+                    <a href="ai4african-health.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">AI4African Health Initiative</a>
+                    <a href="medical-training-excellence.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Medical Training Excellence</a>
+                    <a href="global-health-outreach.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Global Health Outreach</a>
+                    <a href="collaborative-research.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Collaborative Research</a>
+                </div>
+            </div>
+            <a href="past-projects.html">Projects</a>
+            <a href="partners.html">Partnerships</a>
+
+            <!-- Resources dropdown -->
+            <div class="nav-dropdown">
+                <a href="#">Resources <i data-lucide="chevron-down"></i></a>
+                <div class="dropdown-menu">
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+
+            <a href="contact.html">Contact</a>
+            <a href="#XUCGBZUB" style="display: none"></a>
+        </div>
+    </nav>
+
+    <!-- Donate By Check Content -->
+    <main class="donate-check-section">
+        <div class="container donate-grid">
+
+            <!-- Left: Check Donate Card -->
+            <div class="donate-card-wrap">
+                <div class="check-donate-card">
+
+                    <!-- Header -->
+                    <div class="card-header">
+                        <div class="header-icon-circle">
+                            <i data-lucide="pencil-line"></i>
+                        </div>
+                        <div class="header-text">
+                            <h2>DONATE BY CHECK</h2>
+                            <p>Every gift makes a difference.</p>
+                        </div>
+                    </div>
+
+                    <!-- Body -->
+                    <div class="card-body">
+
+                        <!-- Payee Row -->
+                        <div class="info-row">
+                            <div class="info-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Please make checks payable to:</span>
+                                <span class="info-value">International Medical Exchange, Inc.</span>
+                            </div>
+                        </div>
+
+                        <!-- Address Row -->
+                        <div class="info-row">
+                            <div class="info-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Mail to:</span>
+                                <span class="info-value address-value">
+                                    International Medical Exchange, Inc.<br>
+                                    P.O. Box 4234<br>
+                                    Silver Spring, MD 20914<br>
+                                    USA
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Instruction Row -->
+                        <div class="info-row">
+                            <div class="info-icon">
+                                <i data-lucide="clipboard-list"></i>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">MEMO / NOTE REQUIREMENT</span>
+                                <span class="info-value note-instruction">
+                                    We will acknowledge your kindness and gift. Please provide the following information
+                                    in a note with your check:
+                                    <ul class="note-bullets">
+                                        <li>Full Name and Address</li>
+                                        <li>Telephone Number</li>
+                                        <li>E-mail Address</li>
+                                    </ul>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Question Bottom Box -->
+                        <div class="question-box">
+                            <div class="q-icon">
+                                <i data-lucide="help-circle"></i>
+                            </div>
+                            <div class="q-text">
+                                <span class="q-title text-navy">Questions?</span>
+                                <p>Email us at <a href="mailto:info@ime-inc.org">info@ime-inc.org</a> or call <a
+                                        href="tel:+13016082224">+1 (301) 608-2224</a></p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Trust Benefits -->
+            <div class="donate-benefits-wrap">
+                <div class="benefits-header">
+                    <div class="shield-circle">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>YOUR GIFT IS IN GOOD HANDS</h3>
+                </div>
+                <div class="benefits-divider"></div>
+
+                <div class="benefits-list">
+                    <!-- Benefit 1 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-lucide="landmark"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4>501(c)(3) Nonprofit</h4>
+                            <p>Tax ID: 52-2007802</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-lucide="lock"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4>Secure &</h4>
+                            <p>SSL Encrypted Connection</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <div class="benefit-text">
+                            <h4>Trusted by</h4>
+                            <p>Thousands of Donors Globally</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">
+                    <img src="image/Home/footer logo.png" alt="IME Logo">
+                </a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/company/ime4africa/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="past-projects.html">Projects</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy-policy.html">Privacy & Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                    International Medical Exchange, Inc.<br>
+                    P.O. Box 4234<br>
+                    Silver Spring, MD 20914<br>
+                    USA
+                </p>
+                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><a href="tel:+13016082224">+1 (301) 608-2224</a>
+                </p>
+                <p style="font-size: 0.9rem;"><a href="mailto:info@ime-inc.org">info@ime-inc.org</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Our Programs</h4>
+                <ul>
+                    <li><a href="ai4african-health.html">AI4African Health Initiative</a></li>
+                    <li><a href="medical-training-excellence.html">Medical Training Excellence</a></li>
+                    <li><a href="global-health-outreach.html">Global Health Outreach</a></li>
+                    <li><a href="collaborative-research.html">Collaborative Research</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Subscribe</h4>
+                <p>Subscribe to our Newsletter</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i data-lucide="send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright &copy; 2026 International Medical Exchange, Inc. All rights reserved. | Nonprofit Organization
+                Est. 1997</p>
+            <p style="font-size: 0.7rem; color: rgba(255, 255, 255, 0.4); max-width: 800px;">This website uses cookies
+                to enhance your browsing experience and analyze website traffic. We use essential cookies for site
+                functionality, analytics cookies to understand usage patterns, and functional cookies to remember your
+                preferences. You can manage cookie settings through your browser. For more information, see our <a
+                    href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Navbar scroll shadow
+        window.addEventListener('scroll', () => {
+            document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+
+</html>

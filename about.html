@@ -69,7 +69,7 @@
 
                 <!-- Programs dropdown -->
                 <div class="nav-dropdown">
-                    <a href="#">Programs <i data-lucide="chevron-down"></i></a>
+                    <a href="programs.html">Programs <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
                         <a href="ai4african-health.html">AI4African Health Initiative</a>
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
@@ -116,7 +116,7 @@
                 </div>
             </div>
             <div class="mobile-nav-dropdown">
-                <a href="#">Programs <i data-lucide="chevron-down"
+                <a href="programs.html">Programs <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
                     <a href="ai4african-health.html"
@@ -385,7 +385,10 @@
             <h2>Support Our Mission</h2>
             <p>Your donation helps us expand healthcare access and enhance medical training across underserved
                 communities.</p>
-            <a href="#XURMSUVU" style="display: none"></a>
+            <div class="support-buttons">
+                <a href="#XURMSUVU" style="display: none"></a>
+                <a href="donate-check.html" class="btn btn-outline-white">Mail a Check</a>
+                        </div>
         </div>
     </section>
 
@@ -454,6 +457,16 @@
                     href="privacy-policy.html" style="text-decoration: underline;">Privacy Policy</a>.</p>
         </div>
     </footer>
+
+    <!-- Expanded Image Modal -->
+    <div id="imageModal" class="image-modal" aria-hidden="true">
+        <button id="modalCloseBtn" class="modal-close-btn" aria-label="Close expanded image">&times;</button>
+        <div class="modal-content-wrap">
+            <img id="modalImg" class="modal-image" src="" alt="Expanded History Image">
+            <p id="modalCaption" class="modal-caption"></p>
+        </div>
+    </div>
+
     <script>
         lucide.createIcons();
 
@@ -461,6 +474,51 @@
         window.addEventListener('scroll', () => {
             document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
         });
+
+        // Expandable History Image Logic
+        const historyImg = document.querySelector('.history-img-wrap img');
+        const imageModal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImg');
+        const modalCaption = document.getElementById('modalCaption');
+        const modalCloseBtn = document.getElementById('modalCloseBtn');
+        const historyCaptionText = document.querySelector('.history-caption');
+
+        if (historyImg && imageModal && modalImg && modalCloseBtn) {
+            historyImg.addEventListener('click', () => {
+                modalImg.src = historyImg.src;
+                modalImg.alt = historyImg.alt;
+                if (historyCaptionText) {
+                    modalCaption.textContent = historyCaptionText.textContent;
+                }
+                
+                // Show modal
+                imageModal.classList.add('show');
+                imageModal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden'; // Prevent page scroll
+            });
+
+            const closeModal = () => {
+                imageModal.classList.remove('show');
+                imageModal.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = ''; // Restore page scroll
+            };
+
+            modalCloseBtn.addEventListener('click', closeModal);
+            
+            // Close when clicking outside the content wrap
+            imageModal.addEventListener('click', (e) => {
+                if (e.target === imageModal) {
+                    closeModal();
+                }
+            });
+
+            // Close on Escape key press
+            window.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && imageModal.classList.contains('show')) {
+                    closeModal();
+                }
+            });
+        }
     </script>
     <script src="script.js"></script>
 </body>

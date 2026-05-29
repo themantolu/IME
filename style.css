@@ -1703,6 +1703,27 @@ ul {
     }
 }
 
+/* --- Support CTA Custom Buttons --- */
+.support-buttons {
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    align-items: center;
+}
+
+.btn-outline-white {
+    background-color: transparent;
+    border: 2px solid var(--white);
+    color: var(--white) !important;
+}
+
+.btn-outline-white:hover {
+    background-color: var(--white);
+    color: var(--primary-cyan) !important;
+    border-color: var(--white);
+}
+
 /* --- Mobile Typography --- */
 @media (max-width: 767px) {
 

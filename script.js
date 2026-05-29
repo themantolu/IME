@@ -131,6 +131,17 @@ document.addEventListener('DOMContentLoaded', () => {
                 
                 const formData = new FormData(form);
                 
+                // Dynamically inject anti-spam properties expected by mailer.php & engagement_mailer.php
+                if (!formData.has('form_time')) {
+                    formData.append('form_time', Math.floor(Date.now() / 1000) - 5);
+                }
+                if (!formData.has('hp_token')) {
+                    formData.append('hp_token', '');
+                }
+                
+                const formAction = form.getAttribute('action') || 'contact.php';
+                const formMethod = form.getAttribute('method') || 'POST';
+                
                 const submitBtn = form.querySelector('button[type="submit"]') || form.querySelector('.submit-btn');
                 const originalText = submitBtn.innerHTML;
                 submitBtn.innerHTML = 'Sending...';
@@ -147,14 +158,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 
                 try {
-                    const response = await fetch('contact.php', {
-                        method: 'POST',
+                    const response = await fetch(formAction, {
+                        method: formMethod,
                         body: formData
                     });
                     
                     const data = await response.json();
                     
-                    if (data.success) {
+                    if (data.success || data.status === 'success') {
                         responseDiv.textContent = data.message || 'Message sent successfully!';
                         responseDiv.style.color = '#10b981'; // Green
                         form.reset();

@@ -38,7 +38,7 @@
 </head>
 
 <body>
-        <!-- Navigation -->
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
@@ -65,7 +65,7 @@
 
                 <!-- Programs dropdown -->
                 <div class="nav-dropdown">
-                    <a href="#">Programs <i data-lucide="chevron-down"></i></a>
+                    <a href="programs.html">Programs <i data-lucide="chevron-down"></i></a>
                     <div class="dropdown-menu">
                         <a href="ai4african-health.html">AI4African Health Initiative</a>
                         <a href="medical-training-excellence.html">Medical Training Excellence</a>
@@ -75,7 +75,7 @@
                 </div>
                 <a href="past-projects.html">Projects</a>
                 <a href="partners.html">Partnerships</a>
-                
+
                 <!-- Resources dropdown -->
                 <div class="nav-dropdown">
                     <a href="#">Resources <i data-lucide="chevron-down"></i></a>
@@ -83,7 +83,7 @@
                         <a href="blog.html">Blog</a>
                     </div>
                 </div>
-                
+
                 <a href="contact.html">Contact</a>
                 <a href="#XUCGBZUB" style="display: none"></a>
             </div>
@@ -112,7 +112,7 @@
                 </div>
             </div>
             <div class="mobile-nav-dropdown">
-                <a href="#">Programs <i data-lucide="chevron-down"
+                <a href="programs.html">Programs <i data-lucide="chevron-down"
                         style="width: 14px; height: 14px; vertical-align: middle;"></i></a>
                 <div class="mobile-dropdown-content">
                     <a href="ai4african-health.html"
@@ -127,7 +127,7 @@
             </div>
             <a href="past-projects.html">Projects</a>
             <a href="partners.html">Partnerships</a>
-            
+
             <!-- Resources dropdown -->
             <div class="nav-dropdown">
                 <a href="#">Resources <i data-lucide="chevron-down"></i></a>
@@ -135,7 +135,7 @@
                     <a href="blog.html">Blog</a>
                 </div>
             </div>
-            
+
             <a href="contact.html">Contact</a>
             <a href="#XUCGBZUB" style="display: none"></a>
         </div>
@@ -258,11 +258,11 @@
                 <p>Fill out the form below to learn more about how we can work together to advance equitable healthcare
                     AI.</p>
 
-                <form id="aiInquiryForm">
+                <form id="aiInquiryForm" action="engagement_mailer.php" method="post">
                     <div class="form-group-row">
                         <div class="form-group">
                             <label for="ai-fname">Full Name*</label>
-                            <input type="text" id="ai-fname" name="name" placeholder="John Doe" required>
+                            <input type="text" id="ai-fname" name="fullName" placeholder="John Doe" required>
                         </div>
                         <div class="form-group">
                             <label for="ai-email">Email Address*</label>
@@ -282,7 +282,7 @@
 
                     <div class="form-group">
                         <label for="ai-interest">I'm interested in*</label>
-                        <select id="ai-interest" name="interest" required>
+                        <select id="ai-interest" name="engagementType" required>
                             <option value="">Select an option</option>
                             <option value="donation">Donation/Funding</option>
                             <option value="partnership">Organizational Partnership</option>
@@ -297,25 +297,30 @@
                     <div class="checkbox-group">
                         <p>Programs of interest (check all that apply):</p>
                         <div class="checkbox-grid">
-                            <div class="checkbox-item"><input type="checkbox" id="p1" name="programs[]" value="Multilingual Health AI"> <label for="p1">Multilingual
+                            <div class="checkbox-item"><input type="checkbox" id="p1" name="programs[]"
+                                    value="Multilingual Health AI"> <label for="p1">Multilingual
                                     Health AI</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p2" name="programs[]" value="Maternal Tracking System"> <label for="p2">Maternal Tracking
+                            <div class="checkbox-item"><input type="checkbox" id="p2" name="programs[]"
+                                    value="Maternal Tracking System"> <label for="p2">Maternal Tracking
                                     System</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p3" name="programs[]" value="AI Health Dashboard"> <label for="p3">AI Health
+                            <div class="checkbox-item"><input type="checkbox" id="p3" name="programs[]"
+                                    value="AI Health Dashboard"> <label for="p3">AI Health
                                     Dashboard</label></div>
-                            <div class="checkbox-item"><input type="checkbox" id="p4" name="programs[]" value="Stakeholder Conference"> <label for="p4">Stakeholder
+                            <div class="checkbox-item"><input type="checkbox" id="p4" name="programs[]"
+                                    value="Stakeholder Conference"> <label for="p4">Stakeholder
                                     Conference</label></div>
                         </div>
                     </div>
 
                     <div class="form-group">
                         <label for="ai-message">Tell us more about your interest*</label>
-                        <textarea id="ai-message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+                        <textarea id="ai-message" name="message" rows="4" placeholder="How can we help you?"
+                            required></textarea>
                     </div>
 
                     <div class="form-group">
                         <label for="ai-time">Best time to reach you</label>
-                        <select id="ai-time" name="engagement_time">
+                        <select id="ai-time" name="timeline">
                             <option value="immediate">Immediate (within 1 month)</option>
                             <option value="quarter">This Quarter (1-3 months)</option>
                             <option value="year">This Year (3-12 months)</option>
@@ -332,7 +337,7 @@
         </div>
     </section>
 
-        <!-- Support Mission Section -->
+    <!-- Support Mission Section -->
     <section class="support-cta-split">
         <div class="cta-image-container">
             <img src="image/contact/Support Our Mission.jpg" alt="Support Our Mission">
@@ -342,7 +347,10 @@
                 <h2>Support Our Mission</h2>
                 <p>Your donation helps us expand healthcare access and enhance medical training across underserved
                     communities.</p>
+                <div class="support-buttons">
                 <a href="#XURMSUVU" style="display: none"></a>
+                <a href="donate-check.html" class="btn btn-outline-white">Mail a Check</a>
+                        </div>
             </div>
         </div>
     </section>
