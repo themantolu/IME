@@ -1296,6 +1296,7 @@
         grid-template-columns: 1fr;
     }
 
+
     .activities-grid {
         grid-template-columns: 1fr;
     }
@@ -1308,6 +1309,9 @@
     .gov-link-icon {
         transform: rotate(90deg);
     }
+
+
+
 }
 
 @media (max-width: 768px) {
@@ -1326,4 +1330,45 @@
     .directory-card {
         padding: 1.75rem;
     }
+
+    .init-main-card h3 {
+        font-size: 27px;
+    }
+
+    .init-list li {
+
+        font-size: 14px;
+
+    }
+
+    .tab-content-info h4 {
+        font-size: 22px;
+        color: var(--text-dark);
+        margin-bottom: 1rem;
+        font-weight: 700;
+        color: #1954AC
+    }
+
+
+    .tab-content-info p {
+        color: #000000;
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 2rem;
+    }
+
+    .tab-content-list li {
+        font-size: 13px;
+    }
+
+    .reach-title {
+        font-size: 27px;
+    }
+
+
+    .quote-text {
+        font-size: 18px;
+
+    }
+
 }
