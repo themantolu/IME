@@ -255,7 +255,7 @@ ul {
 .section-header h2 {
     font-size: 2.25rem;
     color: var(--primary-navy);
-    margin-bottom: 3rem;
+    margin-bottom: 1rem;
 }
 
 /* --- Navigation --- */
@@ -1722,6 +1722,77 @@ ul {
     background-color: var(--white);
     color: var(--primary-cyan) !important;
     border-color: var(--white);
+}
+
+/* --- African Chapter Section --- */
+.african-chapter-section {
+    padding: 1rem 0 5rem 0;
+
+}
+
+.african-chapter-box {
+    border-radius: 1.5rem;
+    padding: 4rem 2.5rem;
+    color: var(--white);
+    background-color: var(--primary-navy);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+.african-chapter-content {
+    width: 100%;
+    text-align: left;
+}
+
+.african-chapter-content h2 {
+    font-size: 2.25rem;
+    color: var(--white);
+    margin-bottom: 1.25rem;
+    font-weight: 700;
+}
+
+.african-chapter-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+}
+
+.african-chapter-map {
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+}
+
+.african-chapter-map img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.african-chapter-box .btn-yellow:hover .circle-icon-blue {
+    background-color: var(--white);
+    color: var(--primary-navy);
+}
+
+@media (min-width: 992px) {
+    .african-chapter-box {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 4rem 5rem;
+        gap: 4rem;
+    }
+
+    .african-chapter-content {
+        flex: 1.2;
+    }
+
+    .african-chapter-map {
+        flex: 0.8;
+    }
 }
 
 /* --- Mobile Typography --- */

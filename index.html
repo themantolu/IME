@@ -18,6 +18,8 @@
     <script>
         lucide.createIcons();
     </script>
+    <!-- Three.js for 3D Interactive Map/Globe -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <!-- Fundraise Up: the new standard for online giving -->
@@ -59,6 +61,8 @@
                             style="padding-left: 2rem; font-size: 0.85rem;">Board of Directors</a>
                         <a href="leadership.html#advisory-council"
                             style="padding-left: 2rem; font-size: 0.85rem;">Advisory Council</a>
+                        <a href="ime_african_chapter_landing_page.html">IME African Chapter</a>
+                        <a href="gallery.html">Our Gallery</a>
                     </div>
                 </div>
 
@@ -107,6 +111,9 @@
                         style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Board of Directors</a>
                     <a href="leadership.html#advisory-council"
                         style="padding-left:2.5rem;font-size:0.85rem;opacity:0.8;">Advisory Council</a>
+                    <a href="ime_african_chapter_landing_page.html"
+                        style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">IME African Chapter</a>
+                    <a href="gallery.html" style="padding-left:1.5rem;font-size:0.88rem;opacity:0.85;">Our Gallery</a>
                 </div>
             </div>
             <div class="mobile-nav-dropdown">
@@ -234,14 +241,13 @@
                 <div class="icon-box icon-yellow"><i data-lucide="target"></i></div>
                 <h3>Our Mission</h3>
             </div>
-            <p style="margin-bottom: 20px;">IME's mission is to bring together healthcare professionals,
-                policymakers, educators, entrepreneurs,
-                industry leaders, and ICT experts from Africa, the U.S., and the African Diaspora to design and
-                implement innovative and effective programs to enhance and extend healthcare delivery in Africa and
-                underserved communities in the U.S.</p>
+            <p style="margin-bottom: 20px;">IME's mission is to bring together healthcare professionals, policymakers,
+                educators, entrepreneurs, industry leaders, and Information and Communication Technology (ICT) experts
+                from Africa, the USA, and the African Diaspora to collaborate on efforts to enhance healthcare delivery
+                in Africa and in underserved communities in the USA.</p>
 
-            <p> Public, private and academic partnerships are a vital mechanism for African countries to address
-                their multifaceted healthcare challenges successfully.</p>
+            <p> Public, private, and academic partnerships are crucial for Africa to address the multifaceted challenges
+                of its healthcare system, especially in Sub-Saharan Africa.</p>
         </div>
         <div class="mv-card">
             <div class="mv-header">
@@ -258,6 +264,33 @@
             </p>
         </div>
     </section>
+
+    <!-- African Chapter Section -->
+    <section class="african-chapter-section">
+        <div class="container">
+            <div class="african-chapter-box">
+                <div class="african-chapter-content">
+                    <h2>IME African Chapter</h2>
+                    <p>The IME African Chapter represents a growing coalition of member states committed to advancing
+                        digital health infrastructure across the continent.</p>
+                    <a href="ime_african_chapter_landing_page.html" class="btn btn-yellow">
+                        Learn More
+                        <span class="circle-icon-blue">
+                            <i data-lucide="chevron-right"></i>
+                        </span>
+                    </a>
+                </div>
+                <div class="african-chapter-map" style="position: relative;">
+                    <div id="interactive-africa-globe"
+                        style="width: 100%; height: 300px; position: relative; cursor: grab;"></div>
+                    <div id="globe-tooltip-home"
+                        style="position: absolute; background: linear-gradient(rgba(25, 84, 172, 0.95), rgba(25, 84, 172, 0.95)), url('image/Home/pattern.png'); color: #fff; padding: 6px 12px; border-radius: 8px; font-size: 12px; pointer-events: none; display: none; z-index: 10; font-weight: 600; border: 1px solid #14bed9; transform: translate(-50%, -100%); box-shadow: 0 4px 12px rgba(0,0,0,0.15); transition: opacity 0.15s ease;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
     <!-- Programs Section -->
     <section id="programs" class="programs-section bg-light">
@@ -446,7 +479,6 @@
             </div>
         </div>
     </section>
-
     <!-- Board of Directors -->
     <section class="directors-section">
         <div class="container">
@@ -608,7 +640,7 @@
             <div class="support-buttons">
                 <a href="#XURMSUVU" style="display: none"></a>
                 <a href="donate-check.html" class="btn btn-outline-white">Mail a Check</a>
-                        </div>
+            </div>
         </div>
     </section>
 
